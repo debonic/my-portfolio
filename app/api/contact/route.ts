@@ -1,34 +1,25 @@
 import { NextResponse } from "next/server";
-import mongoose from "mongoose";
+import { neon, type NeonQueryFunction } from "@neondatabase/serverless";
 import { Resend } from "resend";
 
-const messageSchema = new mongoose.Schema({
-  name: {
-    type: String,
-    required: true,
-    trim: true,
-  },
+let schemaReady: Promise<unknown> | undefined;
 
-  email: {
-    type: String,
-    required: true,
-    trim: true,
-  },
-
-  message: {
-    type: String,
-    required: true,
-    trim: true,
-  },
-
-  createdAt: {
-    type: Date,
-    default: Date.now,
-  },
-});
-
-const Message =
-  mongoose.models.Message || mongoose.model("Message", messageSchema);
+function ensureSchema(sql: NeonQueryFunction<false, false>) {
+  schemaReady ??= sql.transaction([
+    sql`SELECT pg_advisory_xact_lock(66104112)`,
+    sql`CREATE TABLE IF NOT EXISTS portfolio_inquiries (
+      id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+      name text NOT NULL CHECK (char_length(name) BETWEEN 1 AND 160),
+      email text NOT NULL CHECK (char_length(email) BETWEEN 3 AND 254),
+      message text NOT NULL CHECK (char_length(message) BETWEEN 1 AND 5000),
+      created_at timestamptz NOT NULL DEFAULT now()
+    )`,
+  ]).catch((error: unknown) => {
+    schemaReady = undefined;
+    throw error;
+  });
+  return schemaReady;
+}
 
 function escapeHtml(value: string) {
   return value
@@ -41,7 +32,10 @@ function escapeHtml(value: string) {
 
 export async function POST(request: Request) {
   try {
-    const body = await request.json();
+    const body = await request.json().catch(() => null);
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return NextResponse.json({ success: false, error: "Invalid form submission." }, { status: 400 });
+    }
 
     const name =
       typeof body.name === "string" ? body.name.trim() : "";
@@ -63,6 +57,13 @@ export async function POST(request: Request) {
       );
     }
 
+    if (name.length > 160 || email.length > 254 || message.length > 5000) {
+      return NextResponse.json(
+        { success: false, error: "Please shorten the form fields and try again." },
+        { status: 400 },
+      );
+    }
+
     // Validate email format
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -76,54 +77,33 @@ export async function POST(request: Request) {
       );
     }
 
-    const mongoUri = process.env.MONGODB_URI;
-    const resendApiKey = process.env.RESEND_API_KEY;
-
-    // Check MongoDB configuration
-    if (!mongoUri) {
-      console.error("MONGODB_URI is missing.");
-
+    const databaseUrl = process.env.DATABASE_URL;
+    if (!databaseUrl) {
+      console.error("Portfolio contact database is not configured.");
       return NextResponse.json(
-        {
-          success: false,
-          error: "Server configuration error.",
-        },
-        { status: 500 }
+        { success: false, error: "Server configuration error." },
+        { status: 503 },
       );
     }
 
-    // Check Resend configuration
-    if (!resendApiKey) {
-      console.error("RESEND_API_KEY is missing.");
+    const sql = neon(databaseUrl);
+    await ensureSchema(sql);
+    await sql`INSERT INTO portfolio_inquiries (name, email, message)
+      VALUES (${name}, ${email}, ${message})`;
+    console.info("Portfolio contact inquiry stored.");
 
-      return NextResponse.json(
-        {
-          success: false,
-          error: "Server configuration error.",
-        },
-        { status: 500 }
+    const notificationFailed = () =>
+      NextResponse.json(
+        { success: true, warning: "Message saved, but email notification failed." },
+        { status: 201 },
       );
+    const resendApiKey = process.env.RESEND_API_KEY;
+    if (!resendApiKey) {
+      console.error("Portfolio contact email is not configured.");
+      return notificationFailed();
     }
 
     const resend = new Resend(resendApiKey);
-
-    // Connect to MongoDB
-    if (mongoose.connection.readyState === 0) {
-      await mongoose.connect(mongoUri);
-      console.log("Connected to MongoDB Atlas.");
-    }
-
-    // Save inquiry to MongoDB
-    const newMessage = new Message({
-      name,
-      email,
-      message,
-    });
-
-    await newMessage.save();
-
-    console.log("Message saved to MongoDB.");
-
     // Escape user input before inserting into HTML
     const safeName = escapeHtml(name);
     const safeEmail = escapeHtml(email);
@@ -132,7 +112,7 @@ export async function POST(request: Request) {
     // Send email notification
     // TEMPORARY TEST SETUP:
     // Resend currently only allows your account email as recipient.
-    const { data, error: emailError } = await resend.emails.send({
+    const { error: emailError } = await resend.emails.send({
       from: "STR Portfolio <onboarding@resend.dev>",
       to: ["tatxtsunode@gmail.com"],
       replyTo: email,
@@ -187,27 +167,14 @@ export async function POST(request: Request) {
           </p>
         </div>
       `,
-    });
+    }).catch(() => ({ error: { name: "transport_error" } }));
 
-    console.log("Resend response:", {
-      data,
-      emailError,
-    });
-
-    // Email failed, but the message was already saved in MongoDB
     if (emailError) {
-      console.error("Resend error:", emailError);
-
-      return NextResponse.json(
-        {
-          success: true,
-          warning: "Message saved, but email notification failed.",
-        },
-        { status: 201 }
-      );
+      console.error("Portfolio contact notification failed:", emailError.name);
+      return notificationFailed();
     }
 
-    console.log("Email notification sent successfully.");
+    console.info("Portfolio contact notification accepted.");
 
     return NextResponse.json(
       {
@@ -215,8 +182,8 @@ export async function POST(request: Request) {
       },
       { status: 201 }
     );
-  } catch (error) {
-    console.error("Contact form error:", error);
+  } catch {
+    console.error("Portfolio contact storage failed.");
 
     return NextResponse.json(
       {
