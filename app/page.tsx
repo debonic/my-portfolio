@@ -65,7 +65,11 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Tell me what your team needs help covering.": "Cuéntame qué necesita cubrir tu equipo.",
     "What do you manage?": "¿Qué gestionas?",
     "What sets you apart?": "¿Qué te distingue?",
-    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "Operaciones para huéspedes en Jersey Shore, Vermont y Nueva Orleans.",
+    "Guest operations support for short-term rental teams across the U.S.": "Apoyo operativo para equipos de alquileres de corta estancia en Estados Unidos.",
+    "I answer pre-booking questions, handle reservation changes, and get urgent issues to the right team.": "Respondo preguntas antes de la reserva, gestiono cambios y derivo los problemas urgentes al equipo adecuado.",
+    "I send arrival instructions, check pending verification, and follow up when access is not confirmed.": "Envío instrucciones de llegada, reviso verificaciones pendientes y doy seguimiento si el acceso no está confirmado.",
+    "I log maintenance and turnover issues and leave the next shift a clear action to take.": "Registro problemas de mantenimiento y de preparación, y dejo por escrito el próximo paso para el siguiente turno.",
+    "I document recurring tasks and build reports and checklists for shift handoffs.": "Documento tareas recurrentes y preparo informes y listas de verificación para los cambios de turno.",
     "Based in the Philippines (UTC+8)": "Desde Filipinas (UTC+8)",
     "Short-term rental operations": "Operaciones para alquileres de corta estancia",
     "I handle guest messages, check-ins, escalations, and handoffs for STR teams.": "Soy Von. Atiendo mensajes de huéspedes, coordino llegadas y hago seguimiento de incidencias entre turnos.",
@@ -157,7 +161,11 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Tell me what your team needs help covering.": "Dites-moi ce que votre équipe a besoin de couvrir.",
     "What do you manage?": "Que gérez-vous ?",
     "What sets you apart?": "Qu’est-ce qui vous distingue ?",
-    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "Opérations voyageurs sur la côte du New Jersey, dans le Vermont et à La Nouvelle-Orléans.",
+    "Guest operations support for short-term rental teams across the U.S.": "Soutien opérationnel aux équipes de location de courte durée aux États-Unis.",
+    "I answer pre-booking questions, handle reservation changes, and get urgent issues to the right team.": "Je réponds aux questions avant la réservation, gère les modifications et transmets les urgences à la bonne équipe.",
+    "I send arrival instructions, check pending verification, and follow up when access is not confirmed.": "J’envoie les consignes d’arrivée, vérifie les contrôles en attente et fais le suivi si l’accès n’est pas confirmé.",
+    "I log maintenance and turnover issues and leave the next shift a clear action to take.": "Je note les problèmes de maintenance ou de préparation et j’indique au prochain service la prochaine action à prendre.",
+    "I document recurring tasks and build reports and checklists for shift handoffs.": "Je documente les tâches récurrentes et je prépare les rapports et listes de contrôle pour les passations.",
     "Based in the Philippines (UTC+8)": "Basé aux Philippines (UTC+8)",
     "Short-term rental operations": "Opérations pour locations de courte durée",
     "I handle guest messages, check-ins, escalations, and handoffs for STR teams.": "Je suis Von. Je réponds aux voyageurs, je coordonne les arrivées et je veille au suivi des incidents entre les équipes.",
@@ -249,7 +257,11 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Tell me what your team needs help covering.": "Sabihin mo kung alin ang kailangan ng tulong ng team mo.",
     "What do you manage?": "Ano ang hawak mo?",
     "What sets you apart?": "Ano ang kaibahan mo?",
-    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "Guest operations sa Jersey Shore, Vermont, at New Orleans.",
+    "Guest operations support for short-term rental teams across the U.S.": "Suporta sa guest operations para sa mga short-term rental team sa buong U.S.",
+    "I answer pre-booking questions, handle reservation changes, and get urgent issues to the right team.": "Sinasagot ko ang mga tanong bago mag-book, inaasikaso ang mga pagbabago sa reservation, at ipinapasa ang urgent na problema sa tamang team.",
+    "I send arrival instructions, check pending verification, and follow up when access is not confirmed.": "Pinapadala ko ang arrival instructions, chine-check ang pending verification, at nagfo-follow up kapag hindi pa confirmed ang access.",
+    "I log maintenance and turnover issues and leave the next shift a clear action to take.": "Nire-record ko ang maintenance at turnover issues at iniiwan ang next step para sa susunod na shift.",
+    "I document recurring tasks and build reports and checklists for shift handoffs.": "Dino-document ko ang paulit-ulit na gawain at gumagawa ng reports at checklists para sa shift handoff.",
     "Based in the Philippines (UTC+8)": "Nasa Pilipinas (UTC+8)",
     "Short-term rental operations": "Operations para sa short-term rentals",
     "I handle guest messages, check-ins, escalations, and handoffs for STR teams.": "Ako si Von. Sumasagot ako sa guest messages, nag-aasikaso ng check-in, at nagtutuloy ng mga na-escalate na issue sa susunod na shift.",
@@ -341,7 +353,11 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Tell me what your team needs help covering.": "告诉我你的团队需要哪些支持。",
     "What do you manage?": "你负责管理什么？",
     "What sets you apart?": "你有什么不同？",
-    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "为新泽西海岸、佛蒙特州和新奥尔良的住客提供运营支持。",
+    "Guest operations support for short-term rental teams across the U.S.": "为美国各地的短租团队提供住客运营支持。",
+    "I answer pre-booking questions, handle reservation changes, and get urgent issues to the right team.": "我回答预订前的问题，处理预订变更，并把紧急问题转给合适的团队。",
+    "I send arrival instructions, check pending verification, and follow up when access is not confirmed.": "我发送抵达说明，检查待完成的验证，并跟进尚未确认的入住权限。",
+    "I log maintenance and turnover issues and leave the next shift a clear action to take.": "我记录维修和房源准备问题，并为下一班同事写明后续行动。",
+    "I document recurring tasks and build reports and checklists for shift handoffs.": "我记录重复性工作，并为交接班准备报告和检查清单。",
     "Based in the Philippines (UTC+8)": "位于菲律宾（UTC+8）",
     "Short-term rental operations": "短租运营支持",
     "I handle guest messages, check-ins, escalations, and handoffs for STR teams.": "我是 Von。我负责回复住客消息、协调入住，并跟进交班时尚未解决的问题。",
@@ -439,7 +455,6 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     ", with a technical edge in automation, AI, and practical web projects. I don’t just operate software. I look for ways to make the operation work better.": ", con un enfoque técnico en automatización, IA y proyectos web prácticos. No solo manejo software. Busco formas de hacer que la operación funcione mejor.",
     "STR OPERATIONS · PHILIPPINES · REMOTE": "OPERACIONES STR · FILIPINAS · REMOTO",
     "Guest services across 400+ properties.": "Atención a huéspedes en más de 400 propiedades.",
-    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "Operaciones STR basadas en EE. UU. en varios mercados: NJ Shore, Vermont y Nueva Orleans. Gestiono el trabajo de cara al huésped y los procesos que hay detrás.",
     "Inquiry handling, reservation support, check-in coordination, issue resolution, and escalation management.": "Gestión de consultas, apoyo a reservas, coordinación del check-in, resolución de problemas y gestión de escalaciones.",
     "Pre-arrival workflows, guest verification, preparation, and coordination before check-in day.": "Flujos previos a la llegada, verificación de huéspedes, preparación y coordinación antes del día del check-in.",
     "Maintenance coordination, cleaning follow-up, troubleshooting, and operational tracking across turnovers.": "Coordinación de mantenimiento, seguimiento de limpieza, solución de problemas y control operativo durante los cambios de huéspedes.",
@@ -536,7 +551,6 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     ", with a technical edge in automation, AI, and practical web projects. I don’t just operate software. I look for ways to make the operation work better.": ", avec une dimension technique en automatisation, IA et projets web pratiques. Je ne me contente pas d’utiliser les logiciels. Je cherche des moyens d’améliorer le fonctionnement des opérations.",
     "STR OPERATIONS · PHILIPPINES · REMOTE": "OPÉRATIONS STR · PHILIPPINES · À DISTANCE",
     "Guest services across 400+ properties.": "Service voyageurs pour plus de 400 propriétés.",
-    "U.S.-based STR operations across multiple markets — NJ Shore, Vermont, New Orleans. Handling guest-facing work and the processes behind it.": "Opérations STR basées aux États-Unis sur plusieurs marchés — NJ Shore, Vermont et La Nouvelle-Orléans. Gestion du travail côté voyageurs et des processus qui le soutiennent.",
     "Inquiry handling, reservation support, check-in coordination, issue resolution, and escalation management.": "Gestion des demandes, support des réservations, coordination du check-in, résolution des problèmes et gestion des escalades.",
     "Pre-arrival workflows, guest verification, preparation, and coordination before check-in day.": "Flux avant arrivée, vérification des voyageurs, préparation et coordination avant le jour du check-in.",
     "Maintenance coordination, cleaning follow-up, troubleshooting, and operational tracking across turnovers.": "Coordination de la maintenance, suivi du nettoyage, dépannage et suivi opérationnel entre les séjours.",
@@ -633,7 +647,6 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     ", with a technical edge in automation, AI, and practical web projects. I don’t just operate software. I look for ways to make the operation work better.": ", na may technical edge sa automation, AI, at practical web projects. Hindi lang ako gumagamit ng software. Naghahanap ako ng paraan para mas gumana nang maayos ang operation.",
     "STR OPERATIONS · PHILIPPINES · REMOTE": "STR OPERATIONS · PILIPINAS · REMOTE",
     "Guest services across 400+ properties.": "Guest services para sa 400+ properties.",
-    "U.S.-based STR operations across multiple markets — NJ Shore, Vermont, New Orleans. Handling guest-facing work and the processes behind it.": "U.S.-based STR operations sa iba't ibang markets — NJ Shore, Vermont, at New Orleans. Humahawak ako ng guest-facing work at ng processes sa likod nito.",
     "Inquiry handling, reservation support, check-in coordination, issue resolution, and escalation management.": "Paghawak ng inquiries, reservation support, check-in coordination, pag-resolve ng issues, at escalation management.",
     "Pre-arrival workflows, guest verification, preparation, and coordination before check-in day.": "Pre-arrival workflows, guest verification, preparation, at coordination bago ang check-in day.",
     "Maintenance coordination, cleaning follow-up, troubleshooting, and operational tracking across turnovers.": "Maintenance coordination, cleaning follow-up, troubleshooting, at operational tracking sa turnovers.",
@@ -730,7 +743,6 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     ", with a technical edge in automation, AI, and practical web projects. I don’t just operate software. I look for ways to make the operation work better.": "，同时具备自动化、AI 和实用网页项目方面的技术能力。我不只是使用软件，也会寻找让运营做得更好的方法。",
     "STR OPERATIONS · PHILIPPINES · REMOTE": "STR 运营 · 菲律宾 · 远程",
     "Guest services across 400+ properties.": "服务超过 400 套 STR 房源的客人。",
-    "U.S.-based STR operations across multiple markets — NJ Shore, Vermont, New Orleans. Handling guest-facing work and the processes behind it.": "负责美国多个市场的 STR 运营，包括 NJ Shore、Vermont 和 New Orleans，处理面向客人的工作以及背后的运营流程。",
     "Inquiry handling, reservation support, check-in coordination, issue resolution, and escalation management.": "处理咨询、预订支持、入住协调、问题解决和升级处理。",
     "Pre-arrival workflows, guest verification, preparation, and coordination before check-in day.": "入住前流程、客人验证、准备工作以及入住日前的协调。",
     "Maintenance coordination, cleaning follow-up, troubleshooting, and operational tracking across turnovers.": "维护协调、清洁跟进、故障排查以及换客期间的运营跟踪。",
@@ -1272,6 +1284,42 @@ function PortfolioThemeStyles() {
 }
 
 /* ── MAIN COMPONENT ── */
+function ServiceCard({ id, title, summary, detail }: { id: string; title: string; summary: string; detail: string }) {
+  const [preview, setPreview] = useState(false);
+  const [expanded, setExpanded] = useState(false);
+  const open = preview || expanded;
+
+  useEffect(() => {
+    if (!open) return;
+    function dismiss(event: KeyboardEvent) {
+      if (event.key !== "Escape") return;
+      setPreview(false);
+      setExpanded(false);
+    }
+    window.addEventListener("keydown", dismiss);
+    return () => window.removeEventListener("keydown", dismiss);
+  }, [open]);
+
+  return (
+    <article className="ops-card"
+      onPointerEnter={(event) => { if (event.pointerType === "mouse") setPreview(true); }}
+      onPointerLeave={() => setPreview(false)}>
+      <h3 className="ops-h3">
+        <button type="button" className="ops-toggle" aria-expanded={open} aria-controls={id}
+          onClick={() => { setExpanded(!open); setPreview(false); }}>
+          <span>{title}</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+            <path d="M5 12h14" />
+            <path className="ops-toggle-plus" d="M12 5v14" />
+          </svg>
+        </button>
+      </h3>
+      <p className="ops-p">{summary}</p>
+      <p id={id} className="ops-detail" hidden={!open}>{detail}</p>
+    </article>
+  );
+}
+
 export default function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [typed, setTyped] = useState("");
@@ -1883,9 +1931,7 @@ export default function HomePage() {
         .ops-card {
           background: #fff; border: 1px solid #e8e3dc;
           border-radius: 14px; padding: 1.5rem;
-          transition: box-shadow .2s, transform .2s;
         }
-        .ops-card:hover { box-shadow: 0 6px 28px rgba(0,0,0,0.08); transform: translateY(-2px); }
         .ops-icon { font-size: 1.5rem; margin-bottom: 0.8rem; }
         .ops-h3 { font-size: 0.9rem; font-weight: 700; color: #222; margin-bottom: 0.4rem; }
         .ops-p { font-size: 0.78rem; line-height: 1.7; color: #717171; font-weight: 300; }
@@ -2294,19 +2340,16 @@ export default function HomePage() {
         <div className="sec-inner">
           <Reveal>
             <h2 id="operations-title" className="sec-h2">Guest services across 400+ properties.</h2>
-            <p className="sec-sub">Guest operations across the Jersey Shore, Vermont, and New Orleans.</p>
+            <p className="sec-sub">Guest operations support for short-term rental teams across the U.S.</p>
 
             <div className="ops-grid">
               {[
-                ["Guest Services",        "Guest questions, reservation support, and escalations."],
-                ["Pre-Arrival",            "Arrival instructions, guest verification, and check-in coordination."],
-                ["Maintenance & Cleaning", "Maintenance follow-ups and open turnover issues."],
-                ["Systems & SOPs",         "Documentation, reporting, SOPs, process organization, and operational workflow design."],
-              ].map(([h, p]) => (
-                <article className="ops-card" key={h}>
-                  <h3 className="ops-h3">{h}</h3>
-                  <p className="ops-p">{p}</p>
-                </article>
+                ["Guest Services", "Guest questions, reservation support, and escalations.", "I answer pre-booking questions, handle reservation changes, and get urgent issues to the right team."],
+                ["Pre-Arrival", "Arrival instructions, guest verification, and check-in coordination.", "I send arrival instructions, check pending verification, and follow up when access is not confirmed."],
+                ["Maintenance & Cleaning", "Maintenance follow-ups and open turnover issues.", "I log maintenance and turnover issues and leave the next shift a clear action to take."],
+                ["Systems & SOPs", "Documentation, reporting, SOPs, process organization, and operational workflow design.", "I document recurring tasks and build reports and checklists for shift handoffs."],
+              ].map(([title, summary, detail], index) => (
+                <ServiceCard key={title} id={`service-detail-${index}`} title={title} summary={summary} detail={detail} />
               ))}
             </div>
 
