@@ -11,7 +11,20 @@
 </head>
 <body>
 <a class="skip" href="#workspace">Skip to workspace</a>
-<header class="top wrap"><a href="/#portfolio">Back to portfolio</a><span>STR OpsDesk / Public demo</span></header>
+<div class="app-window">
+<header class="app-header">
+  <div class="app-heading"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M10 4v16m3-10h4m-4 4h4"/></svg><strong>STR Shift Desk</strong></div>
+  <span>Public demo</span>
+</header>
+<aside class="app-sidebar">
+  <nav aria-label="Shift Desk sections">
+    <a href="#workspace"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="16" rx="3"/><path d="M9 9h6m-6 4h6m-6 4h4"/></svg><span>Shift queue</span></a>
+    <a href="#property-notes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM10 20v-6h4v6"/></svg><span>Property notes</span></a>
+    <a href="#saved-replies"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 5H4v11h3v4l5-4h8zM8 9h8m-8 3h5"/></svg><span>Saved replies</span></a>
+    <a href="#shift-handoff"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 14V3m-4 4 4-4 4 4M6 11H4v9h16v-9h-2"/></svg><span>Handoff</span></a>
+  </nav>
+  <a class="portfolio-back" href="/#portfolio">Back to portfolio</a>
+</aside>
 <main class="wrap">
 <section class="intro" aria-labelledby="title">
   <div>
@@ -43,7 +56,7 @@
       <div class="actions"><button type="submit" id="submit-issue">Add follow-up</button><button type="button" class="secondary" id="cancel-edit" hidden>Cancel edit</button></div>
     </form>
   </details>
-  <section class="notes" aria-labelledby="notes-title">
+  <section id="property-notes" class="notes" aria-labelledby="notes-title">
     <h2 id="notes-title">Property notes</h2>
     <form id="note-form" class="fields">
       <label>Property alias <input name="property" required maxlength="64" placeholder="e.g. Juniper Loft"></label>
@@ -54,7 +67,7 @@
   </section>
 </section>
 <div class="side-col">
-  <section class="panel replies" aria-labelledby="reply-title">
+  <section id="saved-replies" class="panel replies" aria-labelledby="reply-title">
     <h2 id="reply-title">Saved replies</h2>
     <p class="muted">Pick a reply, then make it yours. Nothing is sent from here.</p>
     <label for="reply-search">Find a saved reply</label><input id="reply-search" type="search" placeholder="Search parking, checkout, or refunds" autocomplete="off" maxlength="100">
@@ -66,7 +79,7 @@
       <form id="save-form"><label>Reply name<input name="name" required maxlength="45" placeholder="e.g. Parking follow-up"></label><button class="secondary" type="submit">Save current draft</button></form>
     </details>
   </section>
-  <section class="panel handoff" aria-labelledby="handoff-title">
+  <section id="shift-handoff" class="panel handoff" aria-labelledby="handoff-title">
     <h2 id="handoff-title">Shift handoff</h2>
     <label class="sr-only" for="handoff">Copyable shift handoff</label><textarea id="handoff" readonly rows="10"></textarea>
     <div class="actions"><button type="button" data-copy="handoff">Copy handoff</button><button type="button" class="secondary" id="download">Download .txt</button></div>
@@ -77,5 +90,6 @@
 </main>
 <div id="notice" role="status" aria-live="polite"></div>
 <footer class="wrap footer"><p>Built by Von Untalan. No login, no PMS connection. Use aliases and leave out access codes, guest names, and contact details.</p><a href="/#contact">Ask about a tool for your team</a></footer>
+</div>
 </body>
 </html>
