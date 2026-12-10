@@ -286,8 +286,8 @@ html body .portfolio-shell[data-theme="paper"] {
 .portfolio-shell .sidebar-collapse {
   position: absolute;
   z-index: 2;
-  top: 46px;
-  right: -13px;
+  top: 28px;
+  right: 15px;
   display: grid;
   width: 26px;
   height: 26px;
@@ -795,4 +795,68 @@ html body .portfolio-shell .form-btn-coral:hover,
 html body .portfolio-shell .hero-question:hover,
 html body .portfolio-shell .nav-links .nav-cta:hover {
   background: var(--accent-hover) !important;
+}
+
+/* Desktop rail: every control stays within the scrollable panel. */
+@media (min-width: 1101px) {
+  .portfolio-shell:has(> .nav[data-collapsed="true"]) {
+    padding-left: 110px;
+  }
+
+  .portfolio-shell .nav {
+    overflow-x: hidden;
+    scrollbar-width: thin;
+  }
+
+  .portfolio-shell .nav > :not(.sidebar-collapse) {
+    flex-shrink: 0;
+  }
+
+  .portfolio-shell .nav-logo {
+    padding-right: 38px;
+  }
+
+  .portfolio-shell .sidebar-collapse {
+    top: 28px;
+    right: 15px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .portfolio-shell .nav[data-collapsed="true"] .nav-logo {
+    margin-bottom: 41px;
+    padding-right: 0;
+  }
+
+  .portfolio-shell .nav[data-collapsed="true"] .sidebar-collapse {
+    top: 66px;
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .portfolio-shell .nav[data-collapsed="true"] .nav-links a::before {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+  }
+
+  .portfolio-shell .nav[data-collapsed="true"] .nav-tools {
+    padding-top: 12px;
+  }
+
+  .portfolio-shell .nav[data-collapsed="true"] .theme-switcher {
+    flex-direction: column;
+    width: 38px;
+    gap: 1px;
+  }
+
+  .portfolio-shell .nav[data-collapsed="true"] .theme-switcher button {
+    flex: 0 0 auto;
+    width: 30px;
+    min-height: 28px;
+    padding: 0;
+  }
 }
