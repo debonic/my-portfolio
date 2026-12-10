@@ -57,7 +57,9 @@
   <section class="panel replies" aria-labelledby="reply-title">
     <h2 id="reply-title">Saved replies</h2>
     <p class="muted">Pick a reply, then make it yours. Nothing is sent from here.</p>
-    <label for="templates">Saved reply</label><select id="templates"></select>
+    <label for="reply-search">Find a saved reply</label><input id="reply-search" type="search" placeholder="Search parking, checkout, or refunds" autocomplete="off" maxlength="100">
+    <p id="reply-count" class="reply-count" aria-live="polite"></p>
+    <label for="templates">Saved reply</label><select id="templates" aria-describedby="reply-count"></select>
     <label for="draft">Editable reply</label><textarea id="draft" rows="5" maxlength="700"></textarea>
     <div class="actions"><button type="button" data-copy="draft">Copy reply</button></div>
     <details class="save-reply"><summary>Save a new reply for this session</summary>
