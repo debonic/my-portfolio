@@ -1135,3 +1135,16 @@ html body .portfolio-shell .hallmark-about-copy { max-width: 64ch; }
   margin-top: 0.9rem;
   padding-top: 0.8rem;
 }
+
+.portfolio-shell .project-text-link {
+  align-self: start;
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  width: fit-content;
+  font-size: .9rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}

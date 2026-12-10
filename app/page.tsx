@@ -59,6 +59,7 @@ const invoiceTool = {
    English strings remain the source keys so React state and routing stay stable. */
 const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
   es: {
+    "Try the shift desk demo": "Probar la demo de turnos",
     "I started in customer service in 2015. In STR, I cover inquiries through checkout and document handoffs.": "Empecé en atención al cliente en 2015. Hoy apoyo a equipos de alquiler desde la consulta hasta la salida y documento lo que necesita saber el siguiente turno.",
     "“Can this be simpler?”": "¿Se puede simplificar?",
     "Contact me about STR support": "Contáctame sobre soporte operativo para alquileres",
@@ -155,6 +156,7 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "STR OpsDesk":"STR OpsDesk",
   },
   fr: {
+    "Try the shift desk demo": "Essayer la démo de passation",
     "I started in customer service in 2015. In STR, I cover inquiries through checkout and document handoffs.": "J’ai commencé dans le service client en 2015. Aujourd’hui, j’accompagne les équipes de location de la demande au départ et je note ce que l’équipe suivante doit savoir.",
     "“Can this be simpler?”": "Peut-on faire plus simple ?",
     "Contact me about STR support": "Contactez-moi pour vos besoins en location courte durée",
@@ -251,6 +253,7 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "STR OpsDesk":"STR OpsDesk",
   },
   fil: {
+    "Try the shift desk demo": "Subukan ang shift desk demo",
     "I started in customer service in 2015. In STR, I cover inquiries through checkout and document handoffs.": "Nagsimula ako sa customer service noong 2015. Ngayon, tumutulong ako sa rental teams mula inquiry hanggang checkout at sinusulat ko ang kailangang malaman ng susunod na shift.",
     "“Can this be simpler?”": "Pwede bang mas simple?",
     "Contact me about STR support": "Kontakin ako para sa STR support",
@@ -347,6 +350,7 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "STR OpsDesk":"STR OpsDesk",
   },
   zh: {
+    "Try the shift desk demo": "试用交接班演示",
     "I started in customer service in 2015. In STR, I cover inquiries through checkout and document handoffs.": "我在 2015 年开始从事客服工作。现在我为短租团队提供从咨询到退房的支持，并记录下一班需要了解的事项。",
     "“Can this be simpler?”": "能不能更简单？",
     "Contact me about STR support": "联系我，了解短租支持",
@@ -2435,6 +2439,7 @@ export default function HomePage() {
                   <p className="project-cat">{p.category}</p>
                   <h3 className="project-title">{p.title}</h3>
                   <p className="project-desc">{p.description}</p>
+                  {p.title === "STR OpsDesk" && <a className="project-text-link" href="/opsdesk/index.html">Try the shift desk demo</a>}
                 </div>
               </article>
             ))}
