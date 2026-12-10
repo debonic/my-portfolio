@@ -860,3 +860,41 @@ html body .portfolio-shell .nav-links .nav-cta:hover {
     padding: 0;
   }
 }
+
+/* Keep navigation targets steady. The compact rail exposes labels as tooltips. */
+.portfolio-shell .nav-item-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+
+@media (min-width: 1101px) {
+  .portfolio-shell .nav-links a {
+    gap: 10px;
+  }
+
+  .portfolio-shell .nav[data-collapsed="true"] .nav-links a {
+    width: 44px;
+    min-height: 42px;
+    gap: 0;
+  }
+
+  .portfolio-shell .nav[data-collapsed="true"] .nav-links a::before {
+    content: none;
+  }
+
+  .portfolio-shell .nav[data-collapsed="true"] .nav-links .nav-item-label {
+    display: none;
+  }
+
+  html body .portfolio-shell .nav[data-collapsed="true"] .nav-links .nav-cta {
+    background: color-mix(in srgb, var(--accent) 10%, var(--surface)) !important;
+    color: var(--accent) !important;
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 30%, var(--border));
+  }
+
+  html body .portfolio-shell .nav[data-collapsed="true"] .nav-links .nav-cta:hover,
+  html body .portfolio-shell .nav[data-collapsed="true"] .nav-links .nav-cta:focus-visible {
+    background: color-mix(in srgb, var(--accent) 18%, var(--surface)) !important;
+  }
+}

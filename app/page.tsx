@@ -2078,23 +2078,26 @@ export default function HomePage() {
         </div>
         <nav className="nav-links" aria-label="Main navigation">
           {[
-            ["about", "About", "A"],
-            ["experience", "Experience", "E"],
-            ["portfolio", "Projects", "P"],
-            ["skills", "Skills", "S"],
-          ].map(([id, label, short]) => (
+            ["about", "About", "M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"],
+            ["experience", "Experience", "M3 7h18v13H3z M8 7V4h8v3 M3 12h18 M10 12v2h4v-2"],
+            ["portfolio", "Projects", "M3 5h7l2 2h9v13H3z M7 12h10 M7 16h7"],
+            ["skills", "Skills", "M5 6h14 M5 12h14 M5 18h14 M9 3v6 M15 9v6 M9 15v6"],
+            ["contact", "Contact", "M3 5h18v14H3z M3 6l9 7 9-7"],
+          ].map(([id, label, icon]) => (
             <a
               key={id}
               href={`#${id}`}
-              data-short={short}
-              className={activeSection === id ? "active" : ""}
+              className={id === "contact" ? "nav-cta" : activeSection === id ? "active" : ""}
               aria-label={label}
+              title={sidebarCollapsed ? label : undefined}
               aria-current={activeSection === id ? "page" : undefined}
             >
-              {label}
+              <svg className="nav-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+                <path d={icon} />
+              </svg>
+              <span className="nav-item-label">{label}</span>
             </a>
           ))}
-          <a className="nav-cta" href="#contact" data-short="C" aria-label="Contact">Contact</a>
         </nav>
         <button
           className="sidebar-collapse"
@@ -2103,7 +2106,9 @@ export default function HomePage() {
           aria-expanded={!sidebarCollapsed}
           onClick={() => setSidebarCollapsed((collapsed) => !collapsed)}
         >
-          <span aria-hidden="true">{sidebarCollapsed ? "›" : "‹"}</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+            <path d={sidebarCollapsed ? "m9 6 6 6-6 6" : "m15 6-6 6 6 6"} />
+          </svg>
         </button>
         <div className="nav-tools">
           <div className="language-switcher" aria-label="Language selector">
