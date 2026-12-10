@@ -384,6 +384,12 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
 /* ── COMPLETE CONTENT TRANSLATIONS ── */
 const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
   "es": {
+    "I help short-term rental teams": "Ayudo a los equipos de alquiler vacacional a",
+    "keep guest messages, reservations, and escalations moving": "gestionar los mensajes de los huéspedes, las reservas y las incidencias",
+    ". When the same task slows a shift down, I build a tool or automation to make it easier.": ". Cuando una tarea repetitiva ralentiza un turno, creo una herramienta o automatización para simplificarla.",
+    "Get in touch": "Ponte en contacto",
+    "Couldn’t send. Try again or": "No se pudo enviar. Inténtalo de nuevo o",
+    "email me directly": "escríbeme directamente",
     "STR OPERATIONS + TECH + AUTOMATION": "OPERACIONES STR + TECNOLOGÍA + AUTOMATIZACIÓN",
     "Hi, I'm Von.": "Hola, soy Von.",
     "I’m an STR operations specialist focused on ": "Soy especialista en operaciones STR, enfocado en ",
@@ -482,6 +488,12 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Automation & AI": "Automatización e IA"
   },
   "fr": {
+    "I help short-term rental teams": "J’aide les équipes de location courte durée à",
+    "keep guest messages, reservations, and escalations moving": "traiter les messages des voyageurs, les réservations et les incidents",
+    ". When the same task slows a shift down, I build a tool or automation to make it easier.": ". Lorsqu’une tâche répétitive ralentit le travail, je crée un outil ou une automatisation pour la simplifier.",
+    "Get in touch": "Me contacter",
+    "Couldn’t send. Try again or": "Envoi impossible. Réessayez ou",
+    "email me directly": "écrivez-moi directement",
     "STR OPERATIONS + TECH + AUTOMATION": "OPÉRATIONS STR + TECH + AUTOMATISATION",
     "Hi, I'm Von.": "Bonjour, je suis Von.",
     "I’m an STR operations specialist focused on ": "Je suis spécialiste des opérations STR, avec un fort accent sur ",
@@ -580,6 +592,12 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Automation & AI": "Automatisation et IA"
   },
   "fil": {
+    "I help short-term rental teams": "Tinutulungan ko ang mga short-term rental team na",
+    "keep guest messages, reservations, and escalations moving": "asikasuhin ang guest messages, reservations, at mga isyung kailangang i-escalate",
+    ". When the same task slows a shift down, I build a tool or automation to make it easier.": ". Kapag may paulit-ulit na task na nakakapagpabagal ng shift, gumagawa ako ng tool o automation para mas mapadali ito.",
+    "Get in touch": "Makipag-ugnayan",
+    "Couldn’t send. Try again or": "Hindi na-send. Subukan ulit o",
+    "email me directly": "mag-email sa akin",
     "STR OPERATIONS + TECH + AUTOMATION": "STR OPERATIONS + TECH + AUTOMATION",
     "Hi, I'm Von.": "Hi, ako si Von.",
     "I’m an STR operations specialist focused on ": "Isa akong STR operations specialist na nakatuon sa ",
@@ -678,6 +696,12 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Automation & AI": "Automation at AI"
   },
   "zh": {
+    "I help short-term rental teams": "我帮助短租团队",
+    "keep guest messages, reservations, and escalations moving": "及时处理住客消息、预订和需要升级的问题",
+    ". When the same task slows a shift down, I build a tool or automation to make it easier.": "。当重复任务拖慢值班工作时，我会制作工具或设置自动化来简化流程。",
+    "Get in touch": "联系我",
+    "Couldn’t send. Try again or": "发送失败。请重试，或",
+    "email me directly": "直接给我发邮件",
     "STR OPERATIONS + TECH + AUTOMATION": "STR 运营 + 技术 + 自动化",
     "Hi, I'm Von.": "你好，我是 Von。",
     "I’m an STR operations specialist focused on ": "我是 STR 运营专业人士，主要负责",
@@ -1329,6 +1353,8 @@ function ContactCharacter({ state }: { state: CharState }) {
 /* ── MAIN COMPONENT ── */
 export default function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const mobileMenuButtonRef = useRef<HTMLButtonElement>(null);
+  const mobileCloseButtonRef = useRef<HTMLButtonElement>(null);
   const [typed, setTyped] = useState("");
   const [scrolled, setScrolled] = useState(false);
   const [formStatus, setFormStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -1345,6 +1371,19 @@ export default function HomePage() {
       if (formResetTimerRef.current) clearTimeout(formResetTimerRef.current);
     };
   }, []);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    mobileCloseButtonRef.current?.focus();
+    const onEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        mobileMenuButtonRef.current?.focus();
+      }
+    };
+    window.addEventListener("keydown", onEscape);
+    return () => window.removeEventListener("keydown", onEscape);
+  }, [menuOpen]);
 
   /* typing effect */
   useEffect(() => {
@@ -1539,7 +1578,8 @@ export default function HomePage() {
   const setPortfolioLanguage = (nextLanguage: "en" | "es" | "fr" | "fil" | "zh") => setLanguage(nextLanguage);
 
   const scrollTo = (id: string) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    document.getElementById(id)?.scrollIntoView({ behavior: reduceMotion ? "instant" : "smooth" });
     setMenuOpen(false);
   };
 
@@ -2146,7 +2186,6 @@ export default function HomePage() {
 
       {/* ── NAV ── */}
       <header
-        id="top"
         className={`nav ${scrolled ? "scrolled" : ""}`}
         data-collapsed={sidebarCollapsed}
       >
@@ -2236,13 +2275,13 @@ export default function HomePage() {
               </button>
             ))}
           </div>
-          <button className="menu-btn" onClick={() => setMenuOpen(true)} aria-label="Open menu" aria-expanded={menuOpen}>☰</button>
+          <button type="button" ref={mobileMenuButtonRef} className="menu-btn" onClick={() => setMenuOpen(true)} aria-label="Open menu" aria-controls="mobile-menu" aria-expanded={menuOpen}>☰</button>
         </div>
       </header>
 
       {/* ── MOBILE MENU ── */}
-      <div className={`mobile-menu ${menuOpen ? "open" : ""}`} aria-hidden={!menuOpen}>
-        <button className="mobile-close" onClick={() => setMenuOpen(false)} aria-label="Close menu">×</button>
+      <div id="mobile-menu" className={`mobile-menu ${menuOpen ? "open" : ""}`} inert={!menuOpen}>
+        <button type="button" ref={mobileCloseButtonRef} className="mobile-close" onClick={() => { setMenuOpen(false); mobileMenuButtonRef.current?.focus(); }} aria-label="Close menu">×</button>
         {[
           ["about", "About"],
           ["experience", "Experience"],
@@ -2302,12 +2341,12 @@ export default function HomePage() {
               </h1>
 
               <p className="hero-p">
-                I’m an STR operations specialist focused on <strong>guest communications, property management, and operational workflows</strong>, with a technical edge in automation, AI, and practical web projects. I don’t just operate software. I look for ways to make the operation work better.
+                I help short-term rental teams <strong>keep guest messages, reservations, and escalations moving</strong>. When the same task slows a shift down, I build a tool or automation to make it easier.
               </p>
 
               <div className="hero-actions">
                 <button className="btn-coral" onClick={() => scrollTo("portfolio")}>See my work</button>
-                <button className="btn-ghost-white" onClick={() => scrollTo("about")}>How I work</button>
+                <button className="btn-ghost-white" onClick={() => scrollTo("contact")}>Get in touch</button>
               </div>
 
               <div className="hero-meta">
@@ -2675,23 +2714,23 @@ export default function HomePage() {
 
               {/* RIGHT: form */}
               <form onSubmit={handleSubmit}>
-                <label className="form-lbl-dark">Your name or company</label>
+                <label className="form-lbl-dark" htmlFor="contact-name">Your name or company</label>
                 <input
-                  className="form-field-dark" type="text" name="name" required
+                  className="form-field-dark" type="text" name="name" required id="contact-name" autoComplete="name"
                   placeholder="Your name or company"
                   onFocus={() => setFormFocused(true)}
                   onBlur={() => setFormFocused(false)}
                 />
-                <label className="form-lbl-dark">Email</label>
+                <label className="form-lbl-dark" htmlFor="contact-email">Email</label>
                 <input
-                  className="form-field-dark" type="email" name="email" required
+                  className="form-field-dark" type="email" name="email" required id="contact-email" autoComplete="email"
                   placeholder="you@email.com"
                   onFocus={() => setFormFocused(true)}
                   onBlur={() => setFormFocused(false)}
                 />
-                <label className="form-lbl-dark">Message</label>
+                <label className="form-lbl-dark" htmlFor="contact-message">Message</label>
                 <textarea
-                  className="form-field-dark" name="message" rows={5} required
+                  className="form-field-dark" name="message" rows={5} required id="contact-message"
                   placeholder="Tell me about your property or where the operation is getting stuck…"
                   style={{ resize: "none" }}
                   onFocus={() => setFormFocused(true)}
@@ -2700,8 +2739,10 @@ export default function HomePage() {
                 <button className="form-btn-coral" type="submit" disabled={formStatus === "loading"}>
                   {formStatus === "loading" ? "Sending…" : "Send Message"}
                 </button>
-                {formStatus === "success" && <p className="form-msg" style={{ color: "#4ade80" }}>Sent. I'll be in touch soon.</p>}
-                {formStatus === "error"   && <p className="form-msg" style={{ color: "#ef8d82" }}>Something went wrong. Try again.</p>}
+                <div role="status">
+                  {formStatus === "success" && <p className="form-msg" style={{ color: "#4ade80" }}>Sent. I'll be in touch soon.</p>}
+                  {formStatus === "error" && <p className="form-msg" style={{ color: "#ef8d82" }}>Couldn’t send. Try again or <a href="mailto:vonwrkspace@gmail.com">email me directly</a>.</p>}
+                </div>
               </form>
 
             </div>
