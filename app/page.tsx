@@ -10,7 +10,7 @@ const featuredProjects = [
     category: "Chrome Extension · Internal Tool",
     image: "/projects/str-opsdesk-today.png",
     description:
-      "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.",
+      "I built this Chrome extension to track open issues, save reply templates and property notes, and put together the next shift’s handover.",
     tags: ["STR Operations", "Chrome Extension", "Vanilla JS", "Local-first"],
   },
   {
@@ -123,9 +123,9 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "AVAILABLE FOR REMOTE PROJECTS · PHILIPPINES":"DISPONIBLE PARA PROYECTOS REMOTOS · FILIPINAS",
     "STR Operations · Philippines · Remote":"Operaciones STR · Filipinas · Remoto",
     "Guest services across 400+ properties.":"Atención a huéspedes en más de 400 propiedades.",
-    "Need someone who can operate and build?":"¿Necesitas a alguien que pueda operar y construir?",
-    "Operator who likes to build.":"Operador al que le gusta construir.",
-    "The builds behind the thinking.":"Los proyectos detrás de las ideas.",
+    "Talk to me about your rentals":"Hablemos de tus alquileres",
+    "From BPO to rental operations":"Del trabajo en BPO a la gestión de alquileres",
+    "What I build outside work":"Lo que construyo fuera del trabajo",
     "Practical projects showing how I use technology to solve real operational problems.":"Proyectos prácticos que muestran cómo uso la tecnología para resolver problemas operativos reales.",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.":"La parte técnica es el extra: soy autodidacta, curioso y siempre busco una forma práctica de mejorar un proceso.",
     "PERSONAL PROJECT · NO PUBLIC SCREENSHOT":"PROYECTO PERSONAL · SIN CAPTURA PÚBLICA",
@@ -136,7 +136,7 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Years Work Experience":"Años de experiencia laboral",
     "STR OPERATIONS + TECH + AUTOMATION":"OPERACIONES STR + TECNOLOGÍA + AUTOMATIZACIÓN",
     "Comfortable inside the stack.":"Cómodo trabajando dentro de este stack.",
-    "I don't just use tools. I build with them.":"No solo uso herramientas. Construyo con ellas.",
+    "Tools I built":"Herramientas que creé",
     "Operations came first.":"Las operaciones fueron primero.",
     "What do you actually do?":"¿Qué haces realmente?",
     "How do you handle guest communications?":"¿Cómo gestionas la comunicación con los huéspedes?",
@@ -195,9 +195,9 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "AVAILABLE FOR REMOTE PROJECTS · PHILIPPINES":"DISPONIBLE POUR DES PROJETS À DISTANCE · PHILIPPINES",
     "STR Operations · Philippines · Remote":"Opérations STR · Philippines · À distance",
     "Guest services across 400+ properties.":"Service client pour plus de 400 propriétés.",
-    "Need someone who can operate and build?":"Besoin de quelqu’un capable d’opérer et de construire ?",
-    "Operator who likes to build.":"Un opérateur qui aime construire.",
-    "The builds behind the thinking.":"Les projets derrière la réflexion.",
+    "Talk to me about your rentals":"Parlons de vos locations",
+    "From BPO to rental operations":"Du BPO à la gestion de locations",
+    "What I build outside work":"Mes projets en dehors du travail",
     "Practical projects showing how I use technology to solve real operational problems.":"Des projets pratiques montrant comment j’utilise la technologie pour résoudre de vrais problèmes opérationnels.",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.":"La partie technique est un plus : je suis autodidacte, curieux et toujours à la recherche d’une façon pratique d’améliorer un processus.",
     "PERSONAL PROJECT · NO PUBLIC SCREENSHOT":"PROJET PERSONNEL · PAS DE CAPTURE PUBLIQUE",
@@ -208,7 +208,7 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Years Work Experience":"Années d’expérience professionnelle",
     "STR OPERATIONS + TECH + AUTOMATION":"OPÉRATIONS STR + TECH + AUTOMATISATION",
     "Comfortable inside the stack.":"À l’aise dans cet écosystème.",
-    "I don't just use tools. I build with them.":"Je ne me contente pas d’utiliser les outils. Je construis avec eux.",
+    "Tools I built":"Les outils que j’ai créés",
     "Operations came first.":"Les opérations sont venues en premier.",
     "What do you actually do?":"Que faites-vous réellement ?",
     "How do you handle guest communications?":"Comment gérez-vous les échanges avec les voyageurs ?",
@@ -267,9 +267,9 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "AVAILABLE FOR REMOTE PROJECTS · PHILIPPINES":"AVAILABLE PARA SA REMOTE PROJECTS · PILIPINAS",
     "STR Operations · Philippines · Remote":"STR Operations · Pilipinas · Remote",
     "Guest services across 400+ properties.":"Guest services para sa 400+ properties.",
-    "Need someone who can operate and build?":"Kailangan mo ng marunong mag-operate at mag-build?",
-    "Operator who likes to build.":"Operator na mahilig mag-build.",
-    "The builds behind the thinking.":"Mga build sa likod ng mga idea.",
+    "Talk to me about your rentals":"Pag-usapan natin ang rentals mo",
+    "From BPO to rental operations":"Mula BPO hanggang rental operations",
+    "What I build outside work":"Mga ginagawa ko outside work",
     "Practical projects showing how I use technology to solve real operational problems.":"Mga practical project na nagpapakita kung paano ko ginagamit ang tech para lutasin ang totoong operational problems.",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.":"Bonus ang technical side: self-taught ako, curious, at laging naghahanap ng practical na paraan para mapaganda ang proseso.",
     "PERSONAL PROJECT · NO PUBLIC SCREENSHOT":"PERSONAL PROJECT · WALANG PUBLIC SCREENSHOT",
@@ -280,7 +280,7 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Years Work Experience":"Taon ng work experience",
     "STR OPERATIONS + TECH + AUTOMATION":"STR OPERATIONS + TECH + AUTOMATION",
     "Comfortable inside the stack.":"Komportable ako sa tools at systems na gamit sa operations.",
-    "I don't just use tools. I build with them.":"Hindi lang ako gumagamit ng tools. Nagbu-build din ako gamit ang mga ito.",
+    "Tools I built":"Mga tool na ginawa ko",
     "Operations came first.":"Operations ang foundation ko.",
     "What do you actually do?":"Ano ba talaga ang ginagawa mo?",
     "How do you handle guest communications?":"Paano mo hina-handle ang guest communications?",
@@ -339,9 +339,9 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "AVAILABLE FOR REMOTE PROJECTS · PHILIPPINES":"接受远程项目 · 菲律宾",
     "STR Operations · Philippines · Remote":"STR 运营 · 菲律宾 · 远程",
     "Guest services across 400+ properties.":"为 400+ 房源提供客户服务支持。",
-    "Need someone who can operate and build?":"需要一个既能运营又能构建系统的人？",
-    "Operator who likes to build.":"喜欢构建系统的运营人员。",
-    "The builds behind the thinking.":"思考背后的实践项目。",
+    "Talk to me about your rentals":"聊聊你的短租业务",
+    "From BPO to rental operations":"从 BPO 到短租运营",
+    "What I build outside work":"我的业余项目",
     "Practical projects showing how I use technology to solve real operational problems.":"通过实际项目展示我如何用技术解决真实的运营问题。",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.":"技术能力是额外优势：我通过自学不断探索，并喜欢用实际方式优化流程。",
     "PERSONAL PROJECT · NO PUBLIC SCREENSHOT":"个人项目 · 无公开截图",
@@ -352,7 +352,7 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Years Work Experience":"工作经验年数",
     "STR OPERATIONS + TECH + AUTOMATION":"STR 运营 + 技术 + 自动化",
     "Comfortable inside the stack.":"熟悉相关工具与系统。",
-    "I don't just use tools. I build with them.":"我不仅使用工具，也用它们构建系统。",
+    "Tools I built":"我做过的工具",
     "Operations came first.":"运营是我的基础。",
     "What do you actually do?":"你具体做什么？",
     "How do you handle guest communications?":"你如何处理客户沟通？",
@@ -385,8 +385,8 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
 const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
   "es": {
     "I help short-term rental teams": "Ayudo a los equipos de alquiler vacacional a",
-    "keep guest messages, reservations, and escalations moving": "gestionar los mensajes de los huéspedes, las reservas y las incidencias",
-    ". When the same task slows a shift down, I build a tool or automation to make it easier.": ". Cuando una tarea repetitiva ralentiza un turno, creo una herramienta o automatización para simplificarla.",
+    "answer guest messages, handle reservations, and follow up on open issues": "responder a los huéspedes, gestionar reservas y dar seguimiento a las incidencias",
+    ". I built a Chrome extension to keep property notes and shift handovers in one place.": ". Creé una extensión de Chrome para reunir las notas de cada propiedad y los relevos de turno en un solo lugar.",
     "Get in touch": "Ponte en contacto",
     "Couldn’t send. Try again or": "No se pudo enviar. Inténtalo de nuevo o",
     "email me directly": "escríbeme directamente",
@@ -407,12 +407,12 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Built a strong foundation in customer communication, sales, problem-solving, handling difficult conversations, and working inside structured operational environments.": "Construí una base sólida en comunicación con clientes, ventas, resolución de problemas, manejo de conversaciones difíciles y trabajo dentro de entornos operativos estructurados.",
     "Supporting U.S.-based short-term rental operations across multiple markets. Guest services, reservations, pre-arrival workflows, escalations, maintenance coordination, cleaning coordination, reporting, SOPs, and internal operations.": "Apoyo operaciones de alquileres de corta duración en EE. UU. en varios mercados. Atención a huéspedes, reservas, flujos previos a la llegada, escalaciones, coordinación de mantenimiento y limpieza, reportes, SOP y operaciones internas.",
     "Building practical automations, web applications, Chrome extensions, self-hosted systems, and AI-assisted projects alongside operations work. Start with the problem, build the simplest useful solution.": "Construyo automatizaciones prácticas, aplicaciones web, extensiones de Chrome, sistemas autoalojados y proyectos asistidos por IA junto con mi trabajo de operaciones. Empiezo por el problema y construyo la solución útil más sencilla.",
-    "I don't just use tools. I build with them.": "No solo uso herramientas. Construyo con ellas.",
+    "Tools I built": "Herramientas que creé",
     "Practical projects showing how I use technology to solve real operational problems.": "Proyectos prácticos que muestran cómo uso la tecnología para resolver problemas operativos reales.",
     "These are personal experiments and self-taught projects that show what I’m interested in learning beyond day-to-day STR operations. They’re not presented as senior engineering work, but as proof that I like building and figuring things out.": "Son experimentos personales y proyectos de aprendizaje autodidacta que muestran lo que me interesa aprender más allá de las operaciones STR del día a día. No los presento como trabajo de ingeniería senior, sino como prueba de que me gusta construir y entender cómo funcionan las cosas.",
     "My core skill is STR operations. The technical side is an added capability I’m building through self-directed learning and personal projects. I’m not presenting myself as a senior software engineer or AI specialist. I’m comfortable learning new tools, troubleshooting, and building practical things when a real problem gives me a reason to.": "Mi habilidad principal son las operaciones STR. La parte técnica es una capacidad adicional que desarrollo mediante aprendizaje autodidacta y proyectos personales. No me presento como ingeniero de software senior ni como especialista en IA. Me siento cómodo aprendiendo nuevas herramientas, resolviendo problemas y construyendo cosas prácticas cuando un problema real me da una razón para hacerlo.",
-    "Need someone who can operate and build?": "¿Necesitas a alguien que pueda operar y construir?",
-    "Best suited for STR property managers, growing operations teams, and small businesses that need someone who understands both operations and technology.": "Ideal para administradores de propiedades STR, equipos de operaciones en crecimiento y pequeñas empresas que necesitan a alguien que entienda tanto las operaciones como la tecnología.",
+    "Talk to me about your rentals": "Hablemos de tus alquileres",
+    "Tell me how many properties you manage and where you need help. Guest messages, check-ins, or handovers are good places to start.": "Cuéntame cuántas propiedades gestionas y en qué necesitas ayuda. Podemos empezar por los mensajes de huéspedes, las llegadas o los relevos de turno.",
     "My core work is guest communication, property management support, coordination, follow-ups, and the day-to-day workflows that keep short-term rental operations moving.": "Mi trabajo principal es la comunicación con huéspedes, el apoyo a la gestión de propiedades, la coordinación, los seguimientos y los flujos diarios que mantienen en marcha las operaciones de alquileres de corta duración.",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.": "La parte técnica es el extra: soy autodidacta, curioso y siempre busco una forma práctica de mejorar un proceso.",
     "Philippines · UTC+8 · Remote-Ready": "Filipinas · UTC+8 · Disponible para trabajo remoto",
@@ -451,7 +451,7 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "© 2026 Von Untalan · STR Operations & Guest Services Specialist": "© 2026 Von Untalan · Especialista en Operaciones STR y Atención a Huéspedes",
     "STR OpsDesk": "STR OpsDesk",
     "Chrome Extension · Internal Tool": "Extensión de Chrome · Herramienta interna",
-    "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.": "Una extensión de Chrome creada para el trabajo real por turnos en STR: seguimiento de problemas, fragmentos de mensajes, notas de propiedades, generación de handovers y gestión de turnos. La construí porque ninguna herramienta existente encajaba con el flujo real.",
+    "I built this Chrome extension to track open issues, save reply templates and property notes, and put together the next shift’s handover.": "Creé esta extensión de Chrome para seguir incidencias, guardar respuestas y notas de propiedades, y preparar el relevo del turno.",
     "Invoice Generator": "Generador de facturas",
     "Web Application · Freelancer Tool": "Aplicación web · Herramienta para freelancers",
     "A fully featured invoice generator built for freelancers and VAs — 3 templates, custom accent colors, line items with quantity/rate/tax, discount and surcharge logic, payment info (GCash, PayPal, bank), PDF export, and local save/load. No backend, no account needed.": "Un generador de facturas completo para freelancers y VAs: 3 plantillas, colores de acento personalizados, líneas con cantidad/tarifa/impuesto, descuentos y recargos, información de pago (GCash, PayPal, banco), exportación a PDF y guardado/carga local. Sin backend ni cuenta.",
@@ -489,8 +489,8 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
   },
   "fr": {
     "I help short-term rental teams": "J’aide les équipes de location courte durée à",
-    "keep guest messages, reservations, and escalations moving": "traiter les messages des voyageurs, les réservations et les incidents",
-    ". When the same task slows a shift down, I build a tool or automation to make it easier.": ". Lorsqu’une tâche répétitive ralentit le travail, je crée un outil ou une automatisation pour la simplifier.",
+    "answer guest messages, handle reservations, and follow up on open issues": "répondre aux voyageurs, gérer les réservations et suivre les incidents en cours",
+    ". I built a Chrome extension to keep property notes and shift handovers in one place.": ". J’ai créé une extension Chrome pour réunir les notes des logements et les passations de service.",
     "Get in touch": "Me contacter",
     "Couldn’t send. Try again or": "Envoi impossible. Réessayez ou",
     "email me directly": "écrivez-moi directement",
@@ -511,12 +511,12 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Built a strong foundation in customer communication, sales, problem-solving, handling difficult conversations, and working inside structured operational environments.": "J’ai construit une solide base en communication client, vente, résolution de problèmes, gestion des conversations difficiles et travail dans des environnements opérationnels structurés.",
     "Supporting U.S.-based short-term rental operations across multiple markets. Guest services, reservations, pre-arrival workflows, escalations, maintenance coordination, cleaning coordination, reporting, SOPs, and internal operations.": "Je soutiens des opérations de locations courte durée basées aux États-Unis sur plusieurs marchés. Service voyageurs, réservations, flux avant arrivée, escalades, coordination maintenance et nettoyage, reporting, SOP et opérations internes.",
     "Building practical automations, web applications, Chrome extensions, self-hosted systems, and AI-assisted projects alongside operations work. Start with the problem, build the simplest useful solution.": "Je construis des automatisations pratiques, applications web, extensions Chrome, systèmes auto-hébergés et projets assistés par IA en parallèle de mon travail opérationnel. Je pars du problème et construis la solution utile la plus simple.",
-    "I don't just use tools. I build with them.": "Je ne me contente pas d’utiliser les outils. Je construis avec eux.",
+    "Tools I built": "Les outils que j’ai créés",
     "Practical projects showing how I use technology to solve real operational problems.": "Des projets pratiques qui montrent comment j’utilise la technologie pour résoudre de vrais problèmes opérationnels.",
     "These are personal experiments and self-taught projects that show what I’m interested in learning beyond day-to-day STR operations. They’re not presented as senior engineering work, but as proof that I like building and figuring things out.": "Ce sont des expériences personnelles et des projets autodidactes qui montrent ce que j’aime apprendre au-delà des opérations STR quotidiennes. Je ne les présente pas comme du travail d’ingénierie senior, mais comme la preuve que j’aime construire et comprendre les choses.",
     "My core skill is STR operations. The technical side is an added capability I’m building through self-directed learning and personal projects. I’m not presenting myself as a senior software engineer or AI specialist. I’m comfortable learning new tools, troubleshooting, and building practical things when a real problem gives me a reason to.": "Ma compétence principale est l’opérationnel STR. La partie technique est une capacité supplémentaire que je développe grâce à l’apprentissage autodidacte et aux projets personnels. Je ne me présente pas comme ingénieur logiciel senior ou spécialiste de l’IA. Je suis à l’aise pour apprendre de nouveaux outils, résoudre des problèmes et construire des choses pratiques lorsqu’un problème réel me donne une raison de le faire.",
-    "Need someone who can operate and build?": "Besoin de quelqu’un capable d’opérer et de construire ?",
-    "Best suited for STR property managers, growing operations teams, and small businesses that need someone who understands both operations and technology.": "Idéal pour les gestionnaires de propriétés STR, les équipes opérationnelles en croissance et les petites entreprises qui ont besoin de quelqu’un qui comprend à la fois les opérations et la technologie.",
+    "Talk to me about your rentals": "Parlons de vos locations",
+    "Tell me how many properties you manage and where you need help. Guest messages, check-ins, or handovers are good places to start.": "Dites-moi combien de logements vous gérez et sur quoi vous avez besoin d’aide. On peut commencer par les messages des voyageurs, les arrivées ou les passations de service.",
     "My core work is guest communication, property management support, coordination, follow-ups, and the day-to-day workflows that keep short-term rental operations moving.": "Mon travail principal est la communication avec les voyageurs, le soutien à la gestion des propriétés, la coordination, les suivis et les flux quotidiens qui font avancer les opérations de location courte durée.",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.": "La partie technique est un plus : je suis autodidacte, curieux et toujours intéressé par une façon pratique d’améliorer un processus.",
     "Philippines · UTC+8 · Remote-Ready": "Philippines · UTC+8 · Prêt pour le travail à distance",
@@ -555,7 +555,7 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "© 2026 Von Untalan · STR Operations & Guest Services Specialist": "© 2026 Von Untalan · Spécialiste des opérations STR et du service voyageurs",
     "STR OpsDesk": "STR OpsDesk",
     "Chrome Extension · Internal Tool": "Extension Chrome · Outil interne",
-    "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.": "Une extension Chrome personnalisée conçue pour le vrai travail STR par shift — suivi des problèmes, extraits de messages, notes de propriétés, génération de handovers et gestion des shifts. Créée parce qu’aucun outil existant ne correspondait au workflow réel.",
+    "I built this Chrome extension to track open issues, save reply templates and property notes, and put together the next shift’s handover.": "J’ai créé cette extension Chrome pour suivre les incidents, garder les réponses types et les notes des logements, et préparer la passation.",
     "Invoice Generator": "Générateur de factures",
     "Web Application · Freelancer Tool": "Application web · Outil freelance",
     "A fully featured invoice generator built for freelancers and VAs — 3 templates, custom accent colors, line items with quantity/rate/tax, discount and surcharge logic, payment info (GCash, PayPal, bank), PDF export, and local save/load. No backend, no account needed.": "Un générateur de factures complet pour freelances et VAs — 3 modèles, couleurs d’accent personnalisées, lignes avec quantité/tarif/taxe, remises et suppléments, informations de paiement (GCash, PayPal, banque), export PDF et sauvegarde/chargement local. Aucun backend ni compte requis.",
@@ -593,8 +593,8 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
   },
   "fil": {
     "I help short-term rental teams": "Tinutulungan ko ang mga short-term rental team na",
-    "keep guest messages, reservations, and escalations moving": "asikasuhin ang guest messages, reservations, at mga isyung kailangang i-escalate",
-    ". When the same task slows a shift down, I build a tool or automation to make it easier.": ". Kapag may paulit-ulit na task na nakakapagpabagal ng shift, gumagawa ako ng tool o automation para mas mapadali ito.",
+    "answer guest messages, handle reservations, and follow up on open issues": "sumagot sa guest messages, mag-asikaso ng reservations, at mag-follow up sa open issues",
+    ". I built a Chrome extension to keep property notes and shift handovers in one place.": ". Gumawa ako ng Chrome extension para nasa isang lugar ang property notes at shift handovers.",
     "Get in touch": "Makipag-ugnayan",
     "Couldn’t send. Try again or": "Hindi na-send. Subukan ulit o",
     "email me directly": "mag-email sa akin",
@@ -615,12 +615,12 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Built a strong foundation in customer communication, sales, problem-solving, handling difficult conversations, and working inside structured operational environments.": "Nagkaroon ako ng matibay na foundation sa customer communication, sales, problem-solving, pag-handle ng mahihirap na conversations, at pagtatrabaho sa structured operational environments.",
     "Supporting U.S.-based short-term rental operations across multiple markets. Guest services, reservations, pre-arrival workflows, escalations, maintenance coordination, cleaning coordination, reporting, SOPs, and internal operations.": "Nagsu-support ako ng U.S.-based short-term rental operations sa iba't ibang markets. Guest services, reservations, pre-arrival workflows, escalations, maintenance coordination, cleaning coordination, reporting, SOPs, at internal operations.",
     "Building practical automations, web applications, Chrome extensions, self-hosted systems, and AI-assisted projects alongside operations work. Start with the problem, build the simplest useful solution.": "Gumagawa ako ng practical automations, web applications, Chrome extensions, self-hosted systems, at AI-assisted projects kasabay ng operations work. Magsimula sa problema, tapos gumawa ng pinakasimpleng useful solution.",
-    "I don't just use tools. I build with them.": "Hindi lang ako gumagamit ng tools. Nagbu-build din ako gamit ang mga ito.",
+    "Tools I built": "Mga tool na ginawa ko",
     "Practical projects showing how I use technology to solve real operational problems.": "Mga practical project na nagpapakita kung paano ko ginagamit ang tech para lutasin ang totoong operational problems.",
     "These are personal experiments and self-taught projects that show what I’m interested in learning beyond day-to-day STR operations. They’re not presented as senior engineering work, but as proof that I like building and figuring things out.": "Mga personal experiments at self-taught projects ito na nagpapakita kung ano ang gusto kong matutunan lampas sa day-to-day STR operations. Hindi ko sila pinapakita bilang senior engineering work, kundi bilang proof na mahilig akong mag-build at mag-figure out ng mga bagay.",
     "My core skill is STR operations. The technical side is an added capability I’m building through self-directed learning and personal projects. I’m not presenting myself as a senior software engineer or AI specialist. I’m comfortable learning new tools, troubleshooting, and building practical things when a real problem gives me a reason to.": "Ang core skill ko ay STR operations. Ang technical side ay dagdag na capability na binubuo ko sa self-directed learning at personal projects. Hindi ko ipinipresent ang sarili ko bilang senior software engineer o AI specialist. Komportable akong matuto ng bagong tools, mag-troubleshoot, at gumawa ng practical na bagay kapag may totoong problem na kailangan ng solution.",
-    "Need someone who can operate and build?": "Kailangan mo ng marunong mag-operate at mag-build?",
-    "Best suited for STR property managers, growing operations teams, and small businesses that need someone who understands both operations and technology.": "Bagay ito sa STR property managers, growing operations teams, at small businesses na kailangan ng taong naiintindihan ang operations at technology.",
+    "Talk to me about your rentals": "Pag-usapan natin ang rentals mo",
+    "Tell me how many properties you manage and where you need help. Guest messages, check-ins, or handovers are good places to start.": "Sabihin mo kung ilang properties ang hawak mo at saan kailangan ng tulong. Puwedeng simulan sa guest messages, check-ins, o handovers.",
     "My core work is guest communication, property management support, coordination, follow-ups, and the day-to-day workflows that keep short-term rental operations moving.": "Ang core work ko ay guest communication, property management support, coordination, follow-ups, at day-to-day workflows na nagpapatuloy sa STR operations.",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.": "Bonus ang technical side: self-taught ako, curious, at laging naghahanap ng practical na paraan para mapaganda ang proseso.",
     "Philippines · UTC+8 · Remote-Ready": "Pilipinas · UTC+8 · Ready for remote work",
@@ -659,7 +659,7 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "© 2026 Von Untalan · STR Operations & Guest Services Specialist": "© 2026 Von Untalan · STR Operations & Guest Services Specialist",
     "STR OpsDesk": "STR OpsDesk",
     "Chrome Extension · Internal Tool": "Chrome Extension · Internal Tool",
-    "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.": "Custom Chrome extension para sa actual STR shift work — issue tracking, message snippets, property notes, handover generation, at shift management. Ginawa ko ito dahil walang existing tool na swak sa actual workflow.",
+    "I built this Chrome extension to track open issues, save reply templates and property notes, and put together the next shift’s handover.": "Ginawa ko itong Chrome extension para ma-track ang open issues, ma-save ang reply templates at property notes, at maihanda ang handover.",
     "Invoice Generator": "Invoice Generator",
     "Web Application · Freelancer Tool": "Web Application · Freelancer Tool",
     "A fully featured invoice generator built for freelancers and VAs — 3 templates, custom accent colors, line items with quantity/rate/tax, discount and surcharge logic, payment info (GCash, PayPal, bank), PDF export, and local save/load. No backend, no account needed.": "Fully featured invoice generator para sa freelancers at VAs — 3 templates, custom accent colors, line items na may quantity/rate/tax, discount at surcharge logic, payment info (GCash, PayPal, bank), PDF export, at local save/load. Walang backend at walang account na kailangan.",
@@ -697,8 +697,8 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
   },
   "zh": {
     "I help short-term rental teams": "我帮助短租团队",
-    "keep guest messages, reservations, and escalations moving": "及时处理住客消息、预订和需要升级的问题",
-    ". When the same task slows a shift down, I build a tool or automation to make it easier.": "。当重复任务拖慢值班工作时，我会制作工具或设置自动化来简化流程。",
+    "answer guest messages, handle reservations, and follow up on open issues": "回复住客消息、处理预订并跟进未解决的问题",
+    ". I built a Chrome extension to keep property notes and shift handovers in one place.": "。我做了一个 Chrome 扩展，把房源备注和交接记录放在一起。",
     "Get in touch": "联系我",
     "Couldn’t send. Try again or": "发送失败。请重试，或",
     "email me directly": "直接给我发邮件",
@@ -719,12 +719,12 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "Built a strong foundation in customer communication, sales, problem-solving, handling difficult conversations, and working inside structured operational environments.": "建立了扎实的客户沟通、销售、问题解决、困难沟通以及结构化运营环境工作基础。",
     "Supporting U.S.-based short-term rental operations across multiple markets. Guest services, reservations, pre-arrival workflows, escalations, maintenance coordination, cleaning coordination, reporting, SOPs, and internal operations.": "支持美国多个市场的短租运营，包括客户服务、预订、入住前流程、升级处理、维护协调、清洁协调、报告、SOP 和内部运营。",
     "Building practical automations, web applications, Chrome extensions, self-hosted systems, and AI-assisted projects alongside operations work. Start with the problem, build the simplest useful solution.": "在运营工作的同时构建实用的自动化、网页应用、Chrome 扩展、自托管系统和 AI 辅助项目。从问题出发，构建最简单、真正有用的解决方案。",
-    "I don't just use tools. I build with them.": "我不只是使用工具，我也用它们构建东西。",
+    "Tools I built": "我做过的工具",
     "Practical projects showing how I use technology to solve real operational problems.": "通过实际项目展示我如何使用技术解决真实的运营问题。",
     "These are personal experiments and self-taught projects that show what I’m interested in learning beyond day-to-day STR operations. They’re not presented as senior engineering work, but as proof that I like building and figuring things out.": "这些是个人实验和自学项目，展示了我在日常 STR 运营之外感兴趣的学习方向。它们不是以高级工程项目的形式展示，而是证明我喜欢构建和研究事物。",
     "My core skill is STR operations. The technical side is an added capability I’m building through self-directed learning and personal projects. I’m not presenting myself as a senior software engineer or AI specialist. I’m comfortable learning new tools, troubleshooting, and building practical things when a real problem gives me a reason to.": "我的核心能力是 STR 运营。技术能力是我通过自主学习和个人项目逐步建立的额外能力。我不会把自己包装成高级软件工程师或 AI 专家。我擅长学习新工具、排查问题，并在真实问题出现时构建实用的解决方案。",
-    "Need someone who can operate and build?": "需要一个既能运营又能构建的人吗？",
-    "Best suited for STR property managers, growing operations teams, and small businesses that need someone who understands both operations and technology.": "适合 STR 房源管理者、正在成长的运营团队，以及需要同时理解运营与技术的小型企业。",
+    "Talk to me about your rentals": "聊聊你的短租业务",
+    "Tell me how many properties you manage and where you need help. Guest messages, check-ins, or handovers are good places to start.": "告诉我你管理多少套房源，哪些环节需要帮忙。可以从住客消息、入住安排或交接开始。",
     "My core work is guest communication, property management support, coordination, follow-ups, and the day-to-day workflows that keep short-term rental operations moving.": "我的核心工作是客户沟通、房源管理支持、协调、跟进，以及让短租运营持续运转的日常工作流。",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.": "技术能力是额外优势：我靠自学成长，保持好奇，并一直寻找改善流程的实用方法。",
     "Philippines · UTC+8 · Remote-Ready": "菲律宾 · UTC+8 · 可远程合作",
@@ -763,7 +763,7 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "© 2026 Von Untalan · STR Operations & Guest Services Specialist": "© 2026 Von Untalan · STR 运营与客户服务专员",
     "STR OpsDesk": "STR OpsDesk",
     "Chrome Extension · Internal Tool": "Chrome 扩展 · 内部工具",
-    "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.": "为真实 STR 轮班工作打造的 Chrome 扩展——问题跟踪、消息片段、房源备注、交接生成和班次管理。因为没有现成工具真正适合实际工作流程，所以我自己做了它。",
+    "I built this Chrome extension to track open issues, save reply templates and property notes, and put together the next shift’s handover.": "我做这个 Chrome 扩展是为了跟进问题、保存回复模板和房源备注，并准备下一班交接。",
     "Invoice Generator": "发票生成器",
     "Web Application · Freelancer Tool": "网页应用 · 自由职业者工具",
     "A fully featured invoice generator built for freelancers and VAs — 3 templates, custom accent colors, line items with quantity/rate/tax, discount and surcharge logic, payment info (GCash, PayPal, bank), PDF export, and local save/load. No backend, no account needed.": "为自由职业者和 VA 打造的完整发票生成器——3 种模板、自定义强调色、数量/费率/税费明细、折扣与附加费逻辑、支付信息（GCash、PayPal、银行）、PDF 导出以及本地保存/加载。无需后端，也无需账户。",
@@ -2341,7 +2341,7 @@ export default function HomePage() {
               </h1>
 
               <p className="hero-p">
-                I help short-term rental teams <strong>keep guest messages, reservations, and escalations moving</strong>. When the same task slows a shift down, I build a tool or automation to make it easier.
+                I help short-term rental teams <strong>answer guest messages, handle reservations, and follow up on open issues</strong>. I built a Chrome extension to keep property notes and shift handovers in one place.
               </p>
 
               <div className="hero-actions">
@@ -2409,7 +2409,7 @@ export default function HomePage() {
         <div className="sec-inner">
           <Reveal>
             <p className="sec-eyebrow">About</p>
-            <h2 id="about-title" className="sec-h2">Operator who likes to build.</h2>
+            <h2 id="about-title" className="sec-h2">From BPO to rental operations</h2>
 
             <div className="about-grid">
               <div>
@@ -2526,7 +2526,7 @@ export default function HomePage() {
             <div className="portfolio-head">
               <div>
                 <p className="sec-eyebrow">Projects</p>
-                <h2 id="portfolio-title" className="sec-h2">I don't just use tools. I build with them.</h2>
+                <h2 id="portfolio-title" className="sec-h2">Tools I built</h2>
               </div>
               <p style={{ fontSize: "0.82rem", color: "#717171", maxWidth: 320, marginBottom: "0.15rem", fontWeight: 300 }}>
                 Practical projects showing how I use technology to solve real operational problems.
@@ -2569,7 +2569,7 @@ export default function HomePage() {
           <div className="technical-projects">
             <div className="technical-head">
               <p className="sec-eyebrow">Technical Projects</p>
-              <h3 className="sec-h2" style={{ fontSize: "clamp(1.7rem, 3vw, 2.4rem)" }}>The builds behind the thinking.</h3>
+              <h3 className="sec-h2" style={{ fontSize: "clamp(1.7rem, 3vw, 2.4rem)" }}>What I build outside work</h3>
               <p className="sec-sub">These are personal experiments and self-taught projects that show what I’m interested in learning beyond day-to-day STR operations. They’re not presented as senior engineering work, but as proof that I like building and figuring things out.</p>
             </div>
 
@@ -2658,8 +2658,8 @@ export default function HomePage() {
         <div className="sec-inner">
           <Reveal>
             <p className="sec-eyebrow" style={{ color: "#FF5A5F", marginBottom: "0.5rem" }}>Contact</p>
-            <h2 id="contact-title" className="sec-h2 sec-h2-light" style={{ marginBottom: "0.5rem" }}>Need someone who can operate and build?</h2>
-            <p className="sec-sub sec-sub-light" style={{ marginBottom: "2.5rem" }}>Best suited for STR property managers, growing operations teams, and small businesses that need someone who understands both operations and technology.</p>
+            <h2 id="contact-title" className="sec-h2 sec-h2-light" style={{ marginBottom: "0.5rem" }}>Talk to me about your rentals</h2>
+            <p className="sec-sub sec-sub-light" style={{ marginBottom: "2.5rem" }}>Tell me how many properties you manage and where you need help. Guest messages, check-ins, or handovers are good places to start.</p>
 
             {/* 3-col: info | character | form */}
             <div className="contact-3col">
