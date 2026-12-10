@@ -6,14 +6,44 @@ import { useEffect, useRef, useState } from "react";
 /* ── PROJECTS DATA ── */
 const featuredProjects = [
   {
-    title: "STR OpsDesk",
-    category: "Chrome Extension · Internal Tool",
-    image: "/projects/str-opsdesk-today.png",
-    description:
-      "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.",
-    tags: ["STR Operations", "Chrome Extension", "Vanilla JS", "Local-first"],
+    "title": "STR OpsDesk",
+    "category": "Shift toolkit",
+    "image": "/projects/str-shift-snapshot.svg",
+    "imageAlt": "Simplified shift board with fictional follow-ups",
+    "description": "I built a browser-side workspace to keep issue follow-ups, property notes, and message snippets together during a shift.",
+    "tags": [
+      "Shift notes",
+      "Guest follow-ups",
+      "Message snippets"
+    ]
   },
   {
+    "title": "Turnover & Handoff",
+    "category": "Daily operations tracker",
+    "image": "/projects/str-handoff-snapshot.svg",
+    "imageAlt": "Three fictional turnover handoff entries with a next action and role",
+    "description": "I built a daily view for arrivals, departures, and same-day turns. The handoff records the next action and who owns it.",
+    "tags": [
+      "Arrivals and departures",
+      "Same-day turns",
+      "Shift handoff"
+    ]
+  },
+  {
+    "title": "StayDesk",
+    "category": "Inbox prototype",
+    "image": "/projects/str-inbox-snapshot.svg",
+    "imageAlt": "Draft-only guest inbox prototype illustrated with fictional content",
+    "description": "I prototyped an inbox that puts the guest thread, stay details, and a suggested reply in one view. The reply stays a draft for review.",
+    "tags": [
+      "Guest inbox",
+      "Draft only",
+      "Prototype"
+    ]
+  }
+];
+
+const invoiceTool = {
     title: "Invoice Generator",
     category: "Web Application · Freelancer Tool",
     image: "/projects/bon-mode-invoice-studio.svg",
@@ -22,70 +52,7 @@ const featuredProjects = [
     description:
       "Create and preview invoices in PHP, USD, or six other currencies. Add tax or discounts, then download a PDF. No account needed.",
     tags: ["PDF Export", "Multiple Currencies", "Local-first"],
-  },
-  {
-    title: "Personal Budget Tracker",
-    category: "Web Application",
-    image: "/projects/budget-tracker-budget.png",
-    link: "/tools/budget-tracker.html",
-    description:
-      "A custom budgeting and expense-tracking app with calculations, expense categories, and a visual interface designed for practical everyday use.",
-    tags: ["HTML", "CSS", "JavaScript"],
-  },
-];
-
-const technicalProjects = [
-  {
-    title: "Home Server",
-    category: "Infrastructure",
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1400&q=85",
-    description:
-      "An old laptop converted into a personal Ubuntu Server and CasaOS environment running multiple self-hosted services and serving as a personal infrastructure lab.",
-    tags: ["Linux", "Docker", "Networking"],
-  },
-  {
-    title: "n8n Automations",
-    category: "Automation · AI",
-    image: "/projects/n8n-automations.png",
-    description:
-      "Workflow automations connecting tools, APIs, webhooks, and AI-assisted steps to eliminate repetitive manual work across different systems.",
-    tags: ["n8n", "APIs", "Webhooks", "AI"],
-  },
-  {
-    title: "Custom Web Projects",
-    category: "Web Development",
-    image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1400&q=85",
-    description:
-      "Custom websites, dashboards, landing pages, and utility applications built through hands-on and AI-assisted development.",
-    tags: ["HTML", "CSS", "JavaScript"],
-  },
-  {
-    title: "AI-Assisted Development",
-    category: "AI · Development",
-    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1400&q=85",
-    description:
-      "Using AI as a practical development tool to prototype, build, troubleshoot, and turn operational ideas into working projects.",
-    tags: ["Claude", "ChatGPT", "Prompting"],
-  },
-  {
-    title: "Raspberry Pi · Embedded Tech",
-    category: "Technical Experimentation",
-    image: "/projects/raspberry-pi-embedded.png",
-    description:
-      "Ongoing exploration of Raspberry Pi, Arduino, ESP32, networking, automation, and cybersecurity-related projects.",
-    tags: ["Raspberry Pi", "ESP32", "Arduino"],
-  },
-  {
-    title: "My Portfolio",
-    category: "Web Development · Personal Project",
-    image: "/projects/my-portfolio.png",
-    description:
-      "This portfolio itself is one of my personal builds, combining my STR operations background with web development, AI-assisted development, responsive UI, and practical experimentation.",
-    tags: ["Next.js", "React", "UI", "AI-Assisted"],
-  },
-];
-
-
+  };
 
 /* ── CLIENT-SIDE LANGUAGE TRANSLATIONS ──
    Keeps one page structure while translating the visible UI/content for each language.
@@ -1979,6 +1946,11 @@ export default function HomePage() {
           border-bottom: 1px solid #e8e3dc; overflow: hidden; position: relative;
         }
         .project-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .featured-project-grid .project-img { object-fit: contain; }
+        .str-tools-layout { grid-template-columns: minmax(0, 1fr) !important; }
+        .str-side-tool { max-width: 440px; }
+        .str-side-tool .project-img-wrap { height: auto; aspect-ratio: 16 / 9; }
+        .str-side-tool .project-img { object-fit: contain; object-position: center; }
         .project-placeholder {
           width: 100%; height: 100%; display: grid; place-items: center;
           background: repeating-linear-gradient(135deg, #f2ede6, #f2ede6 12px, #ede8e0 12px, #ede8e0 13px);
@@ -2296,25 +2268,25 @@ export default function HomePage() {
         <div className="hero-body">
           <div className="hero-layout">
             <div>
-              <p className="hero-kicker">STR OPERATIONS + TECH + AUTOMATION</p>
+              <p className="hero-kicker">SHORT-TERM RENTAL OPERATIONS</p>
 
               <h1 id="hero-title" className="hero-h1">
-                Hi, I'm <em>Von.</em>
+                Hi, I&apos;m <em>Von.</em>
               </h1>
 
               <p className="hero-p">
-                I’m an STR operations specialist focused on <strong>guest communications, property management, and operational workflows</strong>, with a technical edge in automation, AI, and practical web projects. I don’t just operate software. I look for ways to make the operation work better.
+                I help short-term rental teams <strong>handle guest messages, check-ins, and escalations</strong>. I stay on open issues and document the next step so the next shift knows where to pick up.
               </p>
 
               <div className="hero-actions">
-                <button className="btn-coral" onClick={() => scrollTo("portfolio")}>See my work</button>
-                <button className="btn-ghost-white" onClick={() => scrollTo("about")}>How I work</button>
+                <button className="btn-coral" onClick={() => scrollTo("str-operations")}>See my work</button>
+                <button className="btn-ghost-white" onClick={() => scrollTo("contact")}>Get in touch</button>
               </div>
 
               <div className="hero-meta">
                 <span>400+ STR Properties</span>
                 <span>Remote · UTC+8</span>
-                <span>Operations + Technology</span>
+                <span>Guest Services &amp; Shift Handoffs</span>
               </div>
 
               <div className="hero-system">
@@ -2331,9 +2303,7 @@ export default function HomePage() {
                   "What do you actually do?",
                   "How do you handle guest communications?",
                   "What does property management mean in your role?",
-                  "How do you use automation and AI?",
                   "What makes you different from a typical VA?",
-                  "What technical stuff are you learning?",
                 ].map((question) => (
                   <button
                     key={question}
@@ -2371,13 +2341,13 @@ export default function HomePage() {
         <div className="sec-inner">
           <Reveal>
             <p className="sec-eyebrow">About</p>
-            <h2 id="about-title" className="sec-h2">Operator who likes to build.</h2>
+            <h2 id="about-title" className="sec-h2">What I handle on shift.</h2>
 
             <div className="about-grid">
               <div>
-                <p className="about-p">I'm Von Untalan, a Filipino remote professional with a background in BPO, customer service, short-term rental operations, automation, and technology.</p>
-                <p className="about-p">I started in BPO in 2015 and later moved into remote STR work, where I found I enjoyed more than just communicating with guests. I liked understanding how the operation worked, where processes were repetitive, and where information could get lost.</p>
-                <p className="about-p"><strong>How information moves. Where workflows break down. Why teams keep solving the same problem.</strong> That curiosity eventually led me to teach myself automation, AI, web development, and other technical skills through personal projects. These are interests I’m actively building, not areas where I claim to be an expert.</p>
+                <p className="about-p">I&apos;m Von Untalan, a Filipino remote STR operations specialist. I bring a customer-service background to guest communication and day-to-day property operations.</p>
+                <p className="about-p">I started in BPO in 2015 and moved into remote STR work. I support teams from the first inquiry through checkout, then document what still needs attention.</p>
+                <p className="about-p">When notes or follow-ups are scattered, I build a checklist or a small tool around the shift. The next person can see what happened and what to do next.</p>
               </div>
 
               <div>
@@ -2488,10 +2458,10 @@ export default function HomePage() {
             <div className="portfolio-head">
               <div>
                 <p className="sec-eyebrow">Projects</p>
-                <h2 id="portfolio-title" className="sec-h2">I don't just use tools. I build with them.</h2>
+                <h2 id="portfolio-title" className="sec-h2">Tools I built for STR shifts.</h2>
               </div>
               <p style={{ fontSize: "0.82rem", color: "#717171", maxWidth: 320, marginBottom: "0.15rem", fontWeight: 300 }}>
-                Practical projects showing how I use technology to solve real operational problems.
+                Illustrated snapshots use fictional sample data. Internal tools aren’t linked.
               </p>
             </div>
           </Reveal>
@@ -2501,8 +2471,8 @@ export default function HomePage() {
               <Reveal key={p.title} delay={i * 80}>
                 <article className="project-card">
                   <div className="project-img-wrap">
-                    <img className="project-img" src={p.image} alt={p.imageAlt ?? `${p.title} screenshot`} loading="lazy" />
-                    {p.link && <div className="project-live-badge">LIVE TOOL</div>}
+                    <img className="project-img" src={p.image} alt={p.imageAlt} loading="lazy" />
+                    <div className="project-live-badge">SAMPLE SNAPSHOT</div>
                   </div>
                   <div className="project-body">
                     <div>
@@ -2513,14 +2483,6 @@ export default function HomePage() {
                     <div>
                       <p className="project-desc">{p.description}</p>
                       <div className="project-tag-list">{p.tags.map(t => <span className="project-tag" key={t}>{t}</span>)}</div>
-                      {p.link && (
-                        <a href={p.link} target="_blank" rel="noopener noreferrer" className="project-open-btn">
-                          Open Tool
-                          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="M2 10L10 2M5 2h5v5"/>
-                          </svg>
-                        </a>
-                      )}
                     </div>
                   </div>
                 </article>
@@ -2530,31 +2492,16 @@ export default function HomePage() {
 
           <div className="technical-projects">
             <div className="technical-head">
-              <p className="sec-eyebrow">Technical Projects</p>
-              <h3 className="sec-h2" style={{ fontSize: "clamp(1.7rem, 3vw, 2.4rem)" }}>The builds behind the thinking.</h3>
-              <p className="sec-sub">These are personal experiments and self-taught projects that show what I’m interested in learning beyond day-to-day STR operations. They’re not presented as senior engineering work, but as proof that I like building and figuring things out.</p>
+              <p className="sec-eyebrow">More from me</p>
+              <h3 className="sec-h2" style={{ fontSize: "clamp(1.5rem, 3vw, 2rem)" }}>A free freelancer tool.</h3>
             </div>
-
-            <div className="technical-grid">
-              {technicalProjects.map((p, i) => (
-                <article className="technical-card" key={p.title}>
-                  <div className={`technical-img-wrap ${p.image ? "" : "no-image"}`}>
-                    {p.image
-                      ? <img className="technical-img" src={p.image} alt={`Project visual for ${p.title}`} loading="lazy" />
-                      : <div className="technical-no-image">PERSONAL PROJECT · NO PUBLIC SCREENSHOT</div>
-                    }
-                    {p.image && <span className="technical-visual-label">PROJECT VISUAL</span>}
-                  </div>
-                  <div className="technical-body">
-                    <p className="project-num">TECH / {String(i + 1).padStart(2, "0")}</p>
-                    <h3 className="technical-title">{p.title}</h3>
-                    <p className="technical-cat">{p.category}</p>
-                    <p className="technical-desc">{p.description}</p>
-                    <div className="technical-tags">{p.tags.map(t => <span className="technical-tag" key={t}>{t}</span>)}</div>
-                  </div>
-                </article>
-              ))}
-            </div>
+            <article className="project-card str-side-tool">
+              <div className="project-img-wrap"><img className="project-img" src={invoiceTool.image} alt={invoiceTool.imageAlt} loading="lazy" /></div>
+              <div className="project-body">
+                <div><h4 className="project-title">{invoiceTool.title}</h4><p className="project-cat">{invoiceTool.category}</p></div>
+                <div><p className="project-desc">{invoiceTool.description}</p><a href={invoiceTool.link} target="_blank" rel="noopener noreferrer" className="project-open-btn">Open Tool <span aria-hidden="true">↗</span></a></div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -2566,10 +2513,10 @@ export default function HomePage() {
         <div className="sec-inner">
           <Reveal>
             <p className="sec-eyebrow" style={{ color: "#FF5A5F" }}>Skills & Tools</p>
-            <h2 id="skills-title" className="sec-h2 sec-h2-light">Comfortable inside the stack.</h2>
-            <p className="sec-sub sec-sub-light" style={{ marginBottom: "3rem" }}>My core skill is STR operations. The technical side is an added capability I’m building through self-directed learning and personal projects. I’m not presenting myself as a senior software engineer or AI specialist. I’m comfortable learning new tools, troubleshooting, and building practical things when a real problem gives me a reason to.</p>
+            <h2 id="skills-title" className="sec-h2 sec-h2-light">The platforms I work in.</h2>
+            <p className="sec-sub sec-sub-light" style={{ marginBottom: "3rem" }}>I use property management tools for reservations and guest messages, and team chat, docs, and spreadsheets for follow-ups and handoffs.</p>
 
-            <div className="tools-layout">
+            <div className="tools-layout str-tools-layout">
               <div>
                 <div className="tools-group">
                   <p className="tools-lbl">STR Platforms</p>
@@ -2587,26 +2534,6 @@ export default function HomePage() {
                   <p className="tools-lbl">Design & Productivity</p>
                   <div className="tools-chips">
                     {["Canva", "Notion", "Google Workspace", "Asana"].map(t => <span className="tool-chip-dark" key={t}>{t}</span>)}
-                  </div>
-                </div>
-              </div>
-              <div>
-                <div className="tools-group">
-                  <p className="tools-lbl">Automation & AI</p>
-                  <div className="tools-chips">
-                    {["n8n", "APIs", "Webhooks", "Claude", "ChatGPT", "Prompt Engineering", "AI Workflows"].map(t => <span className="tool-chip-dark" key={t}>{t}</span>)}
-                  </div>
-                </div>
-                <div className="tools-group">
-                  <p className="tools-lbl">Web & Development</p>
-                  <div className="tools-chips">
-                    {["HTML", "CSS", "JavaScript", "React / Next.js"].map(t => <span className="tool-chip-dark" key={t}>{t}</span>)}
-                  </div>
-                </div>
-                <div className="tools-group">
-                  <p className="tools-lbl">Infrastructure</p>
-                  <div className="tools-chips">
-                    {["Linux", "Ubuntu Server", "Docker", "nginx", "CasaOS", "Tailscale", "Raspberry Pi"].map(t => <span className="tool-chip-dark" key={t}>{t}</span>)}
                   </div>
                 </div>
               </div>

@@ -30,8 +30,6 @@ const messageSchema = new mongoose.Schema({
 const Message =
   mongoose.models.Message || mongoose.model("Message", messageSchema);
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 function escapeHtml(value: string) {
   return value
     .replace(/&/g, "&amp;")
@@ -106,6 +104,8 @@ export async function POST(request: Request) {
         { status: 500 }
       );
     }
+
+    const resend = new Resend(resendApiKey);
 
     // Connect to MongoDB
     if (mongoose.connection.readyState === 0) {
