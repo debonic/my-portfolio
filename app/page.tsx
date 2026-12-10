@@ -1224,19 +1224,13 @@ export default function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [typed, setTyped] = useState("");
   const [scrolled, setScrolled] = useState(false);
-  const [formStatus, setFormStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
-  const formResetTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const [formStatus, setFormStatus] = useState<"idle" | "loading" | "success" | "saved" | "error">("idle");
+  const [formFeedback, setFormFeedback] = useState("");
   const [heroQuestion, setHeroQuestion] = useState("What do you actually do?");
   const [theme, setTheme] = useState<"dark" | "light" | "paper">("dark");
   const [language, setLanguage] = useState<"en" | "es" | "fr" | "fil" | "zh">("en");
   const [activeSection, setActiveSection] = useState("home");
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
-
-  useEffect(() => {
-    return () => {
-      if (formResetTimerRef.current) clearTimeout(formResetTimerRef.current);
-    };
-  }, []);
 
   /* typing effect */
   useEffect(() => {
@@ -1437,15 +1431,22 @@ export default function HomePage() {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (formResetTimerRef.current) clearTimeout(formResetTimerRef.current);
+    const form = e.currentTarget;
+    const values = new FormData(form);
+    const body = {
+      name: String(values.get("name") ?? "").trim(),
+      email: String(values.get("email") ?? "").trim(),
+      message: String(values.get("message") ?? "").trim(),
+    };
+
+    setFormFeedback("");
     setFormStatus("loading");
 
-    const form = e.currentTarget;
-    const body = {
-      name: (form.elements.namedItem("name") as HTMLInputElement).value,
-      email: (form.elements.namedItem("email") as HTMLInputElement).value,
-      message: (form.elements.namedItem("message") as HTMLTextAreaElement).value,
-    };
+    if (!body.name || !body.email || !body.message) {
+      setFormFeedback("Please complete all fields.");
+      setFormStatus("error");
+      return;
+    }
 
     try {
       const res = await fetch("/api/contact", {
@@ -1453,19 +1454,28 @@ export default function HomePage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),
       });
+      const result = await res.json().catch(() => null);
 
-      if (!res.ok) throw new Error("Contact request failed");
+      if (!res.ok || result?.success !== true) {
+        const validation = res.status === 400 && (
+          result?.error === "Please complete all fields." ||
+          result?.error === "Please enter a valid email address."
+        );
+        setFormFeedback(validation ? result.error : "Your message couldn’t be submitted. Try again or");
+        setFormStatus("error");
+        return;
+      }
+
+      if (result.warning) {
+        setFormStatus("saved");
+        return;
+      }
 
       setFormStatus("success");
       form.reset();
-      formResetTimerRef.current = setTimeout(() => {
-        setFormStatus("idle");
-      }, 5000);
     } catch {
+      setFormFeedback("Your message couldn’t be submitted. Try again or");
       setFormStatus("error");
-      formResetTimerRef.current = setTimeout(() => {
-        setFormStatus("idle");
-      }, 5000);
     }
   };
 
@@ -2491,27 +2501,30 @@ export default function HomePage() {
 
               {/* RIGHT: form */}
               <form onSubmit={handleSubmit}>
-                <label className="form-lbl-dark">Your name or company</label>
+                <label className="form-lbl-dark" htmlFor="contact-name">Your name or company</label>
                 <input
-                  className="form-field-dark" type="text" name="name" required
+                  className="form-field-dark" type="text" name="name" required id="contact-name" autoComplete="name"
                   placeholder="Your name or company"
                 />
-                <label className="form-lbl-dark">Email</label>
+                <label className="form-lbl-dark" htmlFor="contact-email">Email</label>
                 <input
-                  className="form-field-dark" type="email" name="email" required
+                  className="form-field-dark" type="email" name="email" required id="contact-email" autoComplete="email"
                   placeholder="you@email.com"
                 />
-                <label className="form-lbl-dark">Message</label>
+                <label className="form-lbl-dark" htmlFor="contact-message">Message</label>
                 <textarea
-                  className="form-field-dark" name="message" rows={5} required
+                  className="form-field-dark" name="message" rows={5} required id="contact-message"
                   placeholder="Tell me about your property or where the operation is getting stuck…"
                   style={{ resize: "none" }}
                 />
                 <button className="form-btn-coral" type="submit" disabled={formStatus === "loading"}>
                   {formStatus === "loading" ? "Sending…" : "Send Message"}
                 </button>
-                {formStatus === "success" && <p className="form-msg" style={{ color: "#4ade80" }}>Sent. I'll be in touch soon.</p>}
-                {formStatus === "error"   && <p className="form-msg" style={{ color: "#ef8d82" }}>Something went wrong. Try again.</p>}
+                <div role="status" aria-live="polite">
+                  {formStatus === "success" && <p className="form-msg" style={{ color: "#4ade80" }}>Sent. I&apos;ll be in touch soon.</p>}
+                  {formStatus === "saved" && <p className="form-msg">Your message was saved, but the email notification failed. You can also <a href="mailto:vonwrkspace@gmail.com">email me directly</a>.</p>}
+                  {formStatus === "error" && <p className="form-msg" style={{ color: "#ef8d82" }}>{formFeedback.endsWith(" or") ? <>{formFeedback} <a href="mailto:vonwrkspace@gmail.com">email me directly</a>.</> : formFeedback}</p>}
+                </div>
               </form>
 
             </div>
