@@ -411,7 +411,6 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "My core work is guest communication, property management support, coordination, follow-ups, and the day-to-day workflows that keep short-term rental operations moving.": "Mi trabajo principal es la comunicación con huéspedes, el apoyo a la gestión de propiedades, la coordinación, los seguimientos y los flujos diarios que mantienen en marcha las operaciones de alquileres de corta duración.",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.": "La parte técnica es el extra: soy autodidacta, curioso y siempre busco una forma práctica de mejorar un proceso.",
     "Philippines · UTC+8 · Remote-Ready": "Filipinas · UTC+8 · Disponible para trabajo remoto",
-    "Operate · Build · Improve · Repeat": "Operar · Construir · Mejorar · Repetir",
     "Your name or company": "Tu nombre o empresa",
     "Send Message": "Enviar mensaje",
     "Sending…": "Enviando…",
@@ -509,7 +508,6 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "My core work is guest communication, property management support, coordination, follow-ups, and the day-to-day workflows that keep short-term rental operations moving.": "Mon travail principal est la communication avec les voyageurs, le soutien à la gestion des propriétés, la coordination, les suivis et les flux quotidiens qui font avancer les opérations de location courte durée.",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.": "La partie technique est un plus : je suis autodidacte, curieux et toujours intéressé par une façon pratique d’améliorer un processus.",
     "Philippines · UTC+8 · Remote-Ready": "Philippines · UTC+8 · Prêt pour le travail à distance",
-    "Operate · Build · Improve · Repeat": "Opérer · Construire · Améliorer · Répéter",
     "Your name or company": "Votre nom ou entreprise",
     "Send Message": "Envoyer le message",
     "Sending…": "Envoi…",
@@ -607,7 +605,6 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "My core work is guest communication, property management support, coordination, follow-ups, and the day-to-day workflows that keep short-term rental operations moving.": "Ang core work ko ay guest communication, property management support, coordination, follow-ups, at day-to-day workflows na nagpapatuloy sa STR operations.",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.": "Bonus ang technical side: self-taught ako, curious, at laging naghahanap ng practical na paraan para mapaganda ang proseso.",
     "Philippines · UTC+8 · Remote-Ready": "Pilipinas · UTC+8 · Ready for remote work",
-    "Operate · Build · Improve · Repeat": "Operate · Build · Improve · Repeat",
     "Your name or company": "Pangalan mo o company",
     "Send Message": "I-send ang message",
     "Sending…": "Sini-send…",
@@ -705,7 +702,6 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "My core work is guest communication, property management support, coordination, follow-ups, and the day-to-day workflows that keep short-term rental operations moving.": "我的核心工作是客户沟通、房源管理支持、协调、跟进，以及让短租运营持续运转的日常工作流。",
     "The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.": "技术能力是额外优势：我靠自学成长，保持好奇，并一直寻找改善流程的实用方法。",
     "Philippines · UTC+8 · Remote-Ready": "菲律宾 · UTC+8 · 可远程合作",
-    "Operate · Build · Improve · Repeat": "运营 · 构建 · 改进 · 重复",
     "Your name or company": "你的姓名或公司",
     "Send Message": "发送消息",
     "Sending…": "正在发送…",
@@ -906,33 +902,9 @@ const Stars = ({ n = 5 }: { n?: number }) => (
   </span>
 );
 
-/* ── CONTACT CHARACTERS ── */
-type CharState = "idle" | "wave" | "thinking";
-
-function ContactCharacter({ state }: { state: CharState }) {
-  const [blink, setBlink] = useState(false);
-
-  useEffect(() => {
-    if (state === "wave") return;
-    const blinkOnce = () => {
-      setBlink(true);
-      window.setTimeout(() => setBlink(false), 140);
-    };
-    const id = window.setInterval(blinkOnce, 3200 + Math.random() * 1200);
-    return () => window.clearInterval(id);
-  }, [state]);
-
-  return (
-    <div className="contact-character" aria-hidden="true">
-      <style>{`
-        @keyframes vonBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
-        @keyframes vonWave { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-18deg); } }
-        @keyframes vonShadow { 0%,100% { transform: scaleX(1); } 50% { transform: scaleX(.86); } }
-        .von-body { animation: vonBob 2.8s ease-in-out infinite; transform-origin: center bottom; }
-        .von-wave-arm { animation: vonWave .75s ease-in-out infinite; transform-origin: 72px 87px; }
-        .von-shadow { animation: vonShadow 2.8s ease-in-out infinite; }
-        .von-eye { transition: transform .12s ease; transform-origin: center; }
-
+/* Shared theme styles. */
+function PortfolioThemeStyles() {
+  return <style>{`
         /* ── ACCESSIBILITY + THREE THEMES ── */
         .portfolio-shell {
           --page-bg: #0f1723;
@@ -1157,8 +1129,6 @@ function ContactCharacter({ state }: { state: CharState }) {
         .portfolio-shell[data-theme="paper"] .contact-p,
         .portfolio-shell[data-theme="light"] .contact-link,
         .portfolio-shell[data-theme="paper"] .contact-link,
-        .portfolio-shell[data-theme="light"] .contact-characters-label,
-        .portfolio-shell[data-theme="paper"] .contact-characters-label,
         .portfolio-shell[data-theme="light"] .form-lbl-dark,
         .portfolio-shell[data-theme="paper"] .form-lbl-dark {
           color: var(--muted-strong) !important;
@@ -1247,7 +1217,7 @@ function ContactCharacter({ state }: { state: CharState }) {
         /* ── MOBILE NAV / LAYOUT SAFETY ── */
         .contact-3col {
           display: grid;
-          grid-template-columns: minmax(0, 1fr) 200px minmax(0, 1fr);
+          grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
           gap: 2.5rem;
           align-items: start;
         }
@@ -1259,9 +1229,6 @@ function ContactCharacter({ state }: { state: CharState }) {
           .theme-switcher { display:none; }
           .nav-tools { gap:.45rem; }
           .contact-3col { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; }
-          .contact-3col > :nth-child(2) { grid-column: 1 / -1; grid-row: 1; order: -1; }
-          .contact-3col > :first-child { grid-column: 1; }
-          .contact-3col > :nth-child(3) { grid-column: 2; }
         }
         @media (max-width: 800px) {
           .nav { height:60px; }
@@ -1277,54 +1244,12 @@ function ContactCharacter({ state }: { state: CharState }) {
           .hero-system { max-width:100%; }
           .hero-system span { min-width:0; overflow-wrap:anywhere; }
           .contact-3col { grid-template-columns: 1fr; gap: 1.75rem; }
-          .contact-3col > :first-child,
-          .contact-3col > :nth-child(2),
-          .contact-3col > :nth-child(3) { grid-column: 1; grid-row:auto; }
         }
         @media (prefers-reduced-motion: reduce) {
           *, *::before, *::after { animation-duration:.001ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.001ms !important; }
         }
 
-      `}</style>
-      <div className="von-shadow" style={{ width: 72, height: 9, background: "rgba(0,0,0,.28)", borderRadius: "50%", margin: "0 auto", filter: "blur(4px)" }} />
-      <div className="von-body">
-        <svg viewBox="0 0 100 160" width="150" height="240" xmlns="http://www.w3.org/2000/svg">
-          <rect x="38" y="118" width="10" height="30" rx="5" fill="#1a2e2e" />
-          <rect x="52" y="118" width="10" height="30" rx="5" fill="#1a2e2e" />
-          <ellipse cx="43" cy="148" rx="9" ry="5" fill="#222" />
-          <ellipse cx="57" cy="148" rx="9" ry="5" fill="#222" />
-          <rect x="28" y="82" width="44" height="40" rx="14" fill="#2D6A6A" />
-          <path d="M44 82 L50 90 L56 82" fill="none" stroke="#1a4040" strokeWidth="1.5" strokeLinecap="round" />
-          <rect x="14" y="84" width="16" height="9" rx="4.5" fill="#2D6A6A" />
-          <ellipse cx="12" cy="88" rx="6" ry="6" fill="#f4c49e" />
-          <g className={state === "wave" ? "von-wave-arm" : ""}>
-            <rect x="70" y="84" width="16" height="9" rx="4.5" fill="#2D6A6A" />
-            <ellipse cx="88" cy="88" rx="6" ry="6" fill="#f4c49e" />
-            {state === "wave" && <><line x1="92" y1="86" x2="93" y2="82" stroke="#e8b08a" strokeWidth="1.5" strokeLinecap="round" /><line x1="94" y1="88" x2="96" y2="85" stroke="#e8b08a" strokeWidth="1.5" strokeLinecap="round" /></>}
-          </g>
-          <ellipse cx="50" cy="52" rx="26" ry="28" fill="#f4c49e" />
-          <ellipse cx="24" cy="52" rx="4" ry="5" fill="#f4c49e" />
-          <ellipse cx="76" cy="52" rx="4" ry="5" fill="#f4c49e" />
-          <ellipse cx="50" cy="26" rx="24" ry="10" fill="#3d2314" />
-          <ellipse cx="50" cy="30" rx="22" ry="12" fill="#3d2314" />
-          <path d="M30 30 Q28 20 34 18 M70 30 Q72 20 66 18" stroke="#3d2314" strokeWidth="4" fill="none" strokeLinecap="round" />
-          <path d="M34 53 Q38 50 44 52 M56 52 Q62 50 66 54" stroke="#3d2314" strokeWidth="2.2" fill="none" strokeLinecap="round" />
-          <g className="von-eye" style={{ transform: `scaleY(${blink ? .08 : 1})` }}>
-            <ellipse cx="38" cy="46" rx="2.4" ry="2.7" fill="#2a1a0e" />
-            <ellipse cx="62" cy="46" rx="2.4" ry="2.7" fill="#2a1a0e" />
-            <circle cx="38.8" cy="45.2" r=".9" fill="#fff" opacity=".8" />
-            <circle cx="62.8" cy="45.2" r=".9" fill="#fff" opacity=".8" />
-          </g>
-          <ellipse cx="32" cy="60" rx="6" ry="4" fill="#ffb3ba" opacity=".45" />
-          <ellipse cx="68" cy="60" rx="6" ry="4" fill="#ffb3ba" opacity=".45" />
-          <ellipse cx="50" cy="58" rx="2.5" ry="1.8" fill="#e8a87c" opacity=".6" />
-          <path d="M44 72 Q50 78 56 72" stroke="#3d2314" strokeWidth="2" fill="none" strokeLinecap="round" />
-          {(state === "idle" || state === "thinking") && <><rect x="26" y="108" width="48" height="8" rx="3" fill="#e8e3dc" opacity=".9" /><rect x="30" y="98" width="40" height="12" rx="3" fill="#fff" opacity=".15" /><line x1="34" y1="102" x2="60" y2="102" stroke="#2D6A6A" strokeWidth="1" opacity=".6" /><line x1="34" y1="105" x2="54" y2="105" stroke="#2D6A6A" strokeWidth="1" opacity=".4" /></>}
-          {state === "thinking" && <><circle cx="70" cy="31" r="3" fill="rgba(255,255,255,.15)" /><circle cx="77" cy="23" r="4" fill="rgba(255,255,255,.18)" /><circle cx="84" cy="15" r="6" fill="rgba(255,255,255,.2)" /><text x="84" y="18" fontSize="7" textAnchor="middle" fill="rgba(255,255,255,.75)">?</text></>}
-        </svg>
-      </div>
-    </div>
-  );
+  `}</style>;
 }
 
 /* ── MAIN COMPONENT ── */
@@ -1334,7 +1259,6 @@ export default function HomePage() {
   const [scrolled, setScrolled] = useState(false);
   const [formStatus, setFormStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const formResetTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const [formFocused, setFormFocused] = useState(false);
   const [heroQuestion, setHeroQuestion] = useState("What do you actually do?");
   const [theme, setTheme] = useState<"dark" | "light" | "paper">("dark");
   const [language, setLanguage] = useState<"en" | "es" | "fr" | "fil" | "zh">("en");
@@ -2050,9 +1974,7 @@ export default function HomePage() {
         }
         .contact-h3 { font-family: 'DM Serif Display', serif; font-size: 1.2rem; font-style: italic; color: #fff; margin-bottom: 0.8rem; }
         .contact-p { font-size: 0.8rem; line-height: 1.8; color: rgba(255,255,255,0.55); font-weight: 300; margin-bottom: 0.7rem; }
-        .contact-characters { display: flex; align-items: flex-end; justify-content: center; min-height: 280px; position: relative; }
         .contact-character { width: 150px; position: relative; z-index: 2; }
-        .contact-characters-label { margin-top: .8rem; color: rgba(255,255,255,.42); font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; text-align: center; }
 
         .avail-row { display: flex; align-items: center; gap: 0.5rem; margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.08); font-size: 0.68rem; color: #4ade80; font-weight: 500; }
         .avail-dot { width: 7px; height: 7px; border-radius: 50%; background: #4ade80; animation: pulse 2s ease-in-out infinite; }
@@ -2100,7 +2022,6 @@ export default function HomePage() {
           .hero-corner { display: none; }
 
           .about-grid, .contact-grid, .tools-layout { grid-template-columns: 1fr; gap: 2rem; }
-          .contact-characters { min-height: 230px; }
           .contact-character { width: 135px; }
           .ops-grid { grid-template-columns: 1fr; }
           .nav-links { display: none; }
@@ -2136,7 +2057,6 @@ export default function HomePage() {
           .hero-ask-bubble { right: 70px; top: -34px; max-width: 145px; font-size: .64rem; }
           .social-pill-dark { max-width: 100%; overflow-wrap:anywhere; }
           .contact-info-card { padding: 1.25rem; }
-          .contact-characters { min-height: 200px; }
           .contact-character { width: 118px; }
           .form-field-dark { font-size: 16px; }
         }
@@ -2624,6 +2544,7 @@ export default function HomePage() {
             <p className="sec-sub sec-sub-light" style={{ marginBottom: "2.5rem" }}>Best suited for STR property managers, growing operations teams, and small businesses that need someone who understands both operations and technology.</p>
 
             {/* 3-col: info | character | form */}
+            <PortfolioThemeStyles />
             <div className="contact-3col">
 
               {/* LEFT: info */}
@@ -2639,39 +2560,6 @@ export default function HomePage() {
                   <div className="avail-row"><span className="avail-dot" />Philippines · UTC+8 · Remote-Ready</div>
                 </div>
 
-                {/* speech bubble - changes with form state */}
-                <div style={{
-                  marginTop: "1.2rem",
-                  background: "rgba(255,255,255,0.07)",
-                  border: "1px solid rgba(255,255,255,0.1)",
-                  borderRadius: "12px 12px 12px 4px",
-                  padding: "0.9rem 1.1rem",
-                  fontSize: "0.78rem",
-                  color: "rgba(255,255,255,0.7)",
-                  lineHeight: 1.6,
-                  fontStyle: "italic",
-                  position: "relative",
-                  transition: "all 0.4s ease",
-                }}>
-                  {formStatus === "success"
-                    ? "🎉 Got it! I'll be in touch soon. Salamat!"
-                    : formStatus === "error"
-                    ? "😬 Hmm, something went wrong. Try again?"
-                    : formStatus === "loading"
-                    ? "📨 Sending your message..."
-                    : formFocused
-                    ? "I'm reading every word — tell me about your property! 👀"
-                    : "Hey! I'm Von. Let's work together. Fill out the form →"}
-                </div>
-              </div>
-
-              {/* CENTER: animated Von + sleeping cat */}
-              <div>
-                <div className="contact-characters">
-                  <ContactCharacter state={formFocused ? "thinking" : "idle"} />
-                  
-                </div>
-                <p className="contact-characters-label">Operate · Build · Improve · Repeat</p>
               </div>
 
               {/* RIGHT: form */}
@@ -2680,23 +2568,17 @@ export default function HomePage() {
                 <input
                   className="form-field-dark" type="text" name="name" required
                   placeholder="Your name or company"
-                  onFocus={() => setFormFocused(true)}
-                  onBlur={() => setFormFocused(false)}
                 />
                 <label className="form-lbl-dark">Email</label>
                 <input
                   className="form-field-dark" type="email" name="email" required
                   placeholder="you@email.com"
-                  onFocus={() => setFormFocused(true)}
-                  onBlur={() => setFormFocused(false)}
                 />
                 <label className="form-lbl-dark">Message</label>
                 <textarea
                   className="form-field-dark" name="message" rows={5} required
                   placeholder="Tell me about your property or where the operation is getting stuck…"
                   style={{ resize: "none" }}
-                  onFocus={() => setFormFocused(true)}
-                  onBlur={() => setFormFocused(false)}
                 />
                 <button className="form-btn-coral" type="submit" disabled={formStatus === "loading"}>
                   {formStatus === "loading" ? "Sending…" : "Send Message"}
