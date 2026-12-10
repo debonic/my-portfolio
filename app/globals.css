@@ -549,6 +549,19 @@ html body .portfolio-shell[data-theme="paper"] {
   border-color: var(--border);
 }
 
+.portfolio-shell .project-img-wrap:has(> .project-img[src="/projects/bon-mode-invoice-studio.svg"]) {
+  background: #f7f2e9;
+}
+
+.portfolio-shell .project-img-wrap:has(> .project-img[src="/projects/bon-mode-invoice-studio.svg"]) > .project-img {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 0;
+  padding: 12px;
+  object-fit: contain;
+  object-position: center;
+}
+
 .portfolio-shell .project-title,
 .portfolio-shell .technical-title,
 .portfolio-shell .ops-h3,
