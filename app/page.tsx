@@ -16,11 +16,12 @@ const featuredProjects = [
   {
     title: "Invoice Generator",
     category: "Web Application · Freelancer Tool",
-    image: "/projects/invoice-generator.png",
-    link: "/tools/invoice-generator.html",
+    image: "/projects/bon-mode-invoice-studio.svg",
+    imageAlt: "Illustration of Bon Mode Invoice Studio",
+    link: "https://bon-mode-invoice-studio.vercel.app/",
     description:
-      "A fully featured invoice generator built for freelancers and VAs — 3 templates, custom accent colors, line items with quantity/rate/tax, discount and surcharge logic, payment info (GCash, PayPal, bank), PDF export, and local save/load. No backend, no account needed.",
-    tags: ["HTML", "CSS", "JavaScript", "html2pdf", "Local-first"],
+      "Create and preview invoices in PHP, USD, or six other currencies. Add tax or discounts, then download a PDF. No account needed.",
+    tags: ["PDF Export", "Multiple Currencies", "Local-first"],
   },
   {
     title: "Personal Budget Tracker",
@@ -448,7 +449,7 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.": "Una extensión de Chrome creada para el trabajo real por turnos en STR: seguimiento de problemas, fragmentos de mensajes, notas de propiedades, generación de handovers y gestión de turnos. La construí porque ninguna herramienta existente encajaba con el flujo real.",
     "Invoice Generator": "Generador de facturas",
     "Web Application · Freelancer Tool": "Aplicación web · Herramienta para freelancers",
-    "A fully featured invoice generator built for freelancers and VAs — 3 templates, custom accent colors, line items with quantity/rate/tax, discount and surcharge logic, payment info (GCash, PayPal, bank), PDF export, and local save/load. No backend, no account needed.": "Un generador de facturas completo para freelancers y VAs: 3 plantillas, colores de acento personalizados, líneas con cantidad/tarifa/impuesto, descuentos y recargos, información de pago (GCash, PayPal, banco), exportación a PDF y guardado/carga local. Sin backend ni cuenta.",
+    "Create and preview invoices in PHP, USD, or six other currencies. Add tax or discounts, then download a PDF. No account needed.": "Crea y revisa facturas en PHP, USD u otras seis monedas. Añade impuestos o descuentos y descarga un PDF. No necesitas cuenta.",
     "Personal Budget Tracker": "Control de presupuesto personal",
     "Web Application": "Aplicación web",
     "A custom budgeting and expense-tracking app with calculations, expense categories, and a visual interface designed for practical everyday use.": "Una aplicación personalizada para presupuestos y control de gastos, con cálculos, categorías de gastos y una interfaz visual pensada para el uso diario.",
@@ -546,7 +547,7 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.": "Une extension Chrome personnalisée conçue pour le vrai travail STR par shift — suivi des problèmes, extraits de messages, notes de propriétés, génération de handovers et gestion des shifts. Créée parce qu’aucun outil existant ne correspondait au workflow réel.",
     "Invoice Generator": "Générateur de factures",
     "Web Application · Freelancer Tool": "Application web · Outil freelance",
-    "A fully featured invoice generator built for freelancers and VAs — 3 templates, custom accent colors, line items with quantity/rate/tax, discount and surcharge logic, payment info (GCash, PayPal, bank), PDF export, and local save/load. No backend, no account needed.": "Un générateur de factures complet pour freelances et VAs — 3 modèles, couleurs d’accent personnalisées, lignes avec quantité/tarif/taxe, remises et suppléments, informations de paiement (GCash, PayPal, banque), export PDF et sauvegarde/chargement local. Aucun backend ni compte requis.",
+    "Create and preview invoices in PHP, USD, or six other currencies. Add tax or discounts, then download a PDF. No account needed.": "Créez et prévisualisez des factures en PHP, USD ou six autres devises. Ajoutez des taxes ou des remises, puis téléchargez un PDF. Aucun compte requis.",
     "Personal Budget Tracker": "Suivi de budget personnel",
     "Web Application": "Application web",
     "A custom budgeting and expense-tracking app with calculations, expense categories, and a visual interface designed for practical everyday use.": "Une application personnalisée de budget et de suivi des dépenses, avec calculs, catégories de dépenses et interface visuelle conçue pour un usage quotidien.",
@@ -644,7 +645,7 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.": "Custom Chrome extension para sa actual STR shift work — issue tracking, message snippets, property notes, handover generation, at shift management. Ginawa ko ito dahil walang existing tool na swak sa actual workflow.",
     "Invoice Generator": "Invoice Generator",
     "Web Application · Freelancer Tool": "Web Application · Freelancer Tool",
-    "A fully featured invoice generator built for freelancers and VAs — 3 templates, custom accent colors, line items with quantity/rate/tax, discount and surcharge logic, payment info (GCash, PayPal, bank), PDF export, and local save/load. No backend, no account needed.": "Fully featured invoice generator para sa freelancers at VAs — 3 templates, custom accent colors, line items na may quantity/rate/tax, discount at surcharge logic, payment info (GCash, PayPal, bank), PDF export, at local save/load. Walang backend at walang account na kailangan.",
+    "Create and preview invoices in PHP, USD, or six other currencies. Add tax or discounts, then download a PDF. No account needed.": "Gumawa at i-preview ang invoice sa PHP, USD, o anim na ibang currency. Magdagdag ng tax o discount, tapos i-download ang PDF. Walang kailangang account.",
     "Personal Budget Tracker": "Personal Budget Tracker",
     "Web Application": "Web Application",
     "A custom budgeting and expense-tracking app with calculations, expense categories, and a visual interface designed for practical everyday use.": "Custom budgeting at expense-tracking app na may calculations, expense categories, at visual interface para sa practical everyday use.",
@@ -742,7 +743,7 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "A custom Chrome extension built for real STR shift work — issue tracking, message snippets, property notes, handover generation, and shift management. Built because no existing tool fit the actual workflow.": "为真实 STR 轮班工作打造的 Chrome 扩展——问题跟踪、消息片段、房源备注、交接生成和班次管理。因为没有现成工具真正适合实际工作流程，所以我自己做了它。",
     "Invoice Generator": "发票生成器",
     "Web Application · Freelancer Tool": "网页应用 · 自由职业者工具",
-    "A fully featured invoice generator built for freelancers and VAs — 3 templates, custom accent colors, line items with quantity/rate/tax, discount and surcharge logic, payment info (GCash, PayPal, bank), PDF export, and local save/load. No backend, no account needed.": "为自由职业者和 VA 打造的完整发票生成器——3 种模板、自定义强调色、数量/费率/税费明细、折扣与附加费逻辑、支付信息（GCash、PayPal、银行）、PDF 导出以及本地保存/加载。无需后端，也无需账户。",
+    "Create and preview invoices in PHP, USD, or six other currencies. Add tax or discounts, then download a PDF. No account needed.": "用 PHP、USD 或其他六种货币创建并预览发票。添加税费或折扣后下载 PDF。无需注册。",
     "Personal Budget Tracker": "个人预算追踪器",
     "Web Application": "网页应用",
     "A custom budgeting and expense-tracking app with calculations, expense categories, and a visual interface designed for practical everyday use.": "自定义预算与支出跟踪应用，包含计算功能、支出分类和适合日常使用的可视化界面。",
@@ -2500,7 +2501,7 @@ export default function HomePage() {
               <Reveal key={p.title} delay={i * 80}>
                 <article className="project-card">
                   <div className="project-img-wrap">
-                    <img className="project-img" src={p.image} alt={`${p.title} screenshot`} loading="lazy" />
+                    <img className="project-img" src={p.image} alt={p.imageAlt ?? `${p.title} screenshot`} loading="lazy" />
                     {p.link && <div className="project-live-badge">LIVE TOOL</div>}
                   </div>
                   <div className="project-body">
