@@ -31,57 +31,63 @@ html {
 }
 
 html body .portfolio-shell {
-  --page-bg: #0a0a0a;
-  --surface: #141414;
-  --surface-2: #1d1d1d;
-  --text: #ededed;
-  --muted: #a1a1a1;
-  --muted-strong: #c4c4c4;
-  --border: rgb(255 255 255 / 9%);
-  --border-soft: rgb(255 255 255 / 6%);
-  --divider: rgb(255 255 255 / 9%);
-  --accent: #7db3e8;
-  --hero-bg: #0a0a0a;
-  --hero-panel: #141414;
+  --page-bg: #211a1c;
+  --surface: #2c2326;
+  --surface-2: #392c30;
+  --text: #fff5f3;
+  --muted: #c9b7bb;
+  --muted-strong: #e8d9dc;
+  --border: #49383d;
+  --border-soft: #3b2e32;
+  --divider: #4a393e;
+  --accent: #ff9198;
+  --hero-bg: #211a1c;
+  --hero-panel: #2c2326;
   --hero-panel-border: rgb(255 255 255 / 10%);
   --footer-bg: transparent;
-  --focus: #a8d1f6;
+  --focus: #ffafb4;
+  --accent-fill: #c52649;
+  --accent-hover: #a7213e;
 }
 
 html body .portfolio-shell[data-theme="light"] {
-  --page-bg: #f0f8ff;
+  --page-bg: #fff9f8;
   --surface: #ffffff;
-  --surface-2: #e6f0fa;
-  --text: #0e1b2a;
-  --muted: #566779;
-  --muted-strong: #44566b;
-  --border: rgb(14 27 42 / 10%);
-  --border-soft: rgb(14 27 42 / 7%);
-  --divider: rgb(14 27 42 / 10%);
-  --accent: #2d78c2;
-  --hero-bg: #f0f8ff;
+  --surface-2: #ffefed;
+  --text: #292123;
+  --muted: #68575b;
+  --muted-strong: #55464a;
+  --border: #eadad9;
+  --border-soft: #f0e3e1;
+  --divider: #ecdedd;
+  --accent: #b82042;
+  --hero-bg: #fff9f8;
   --hero-panel: #ffffff;
   --hero-panel-border: rgb(14 27 42 / 12%);
   --footer-bg: transparent;
-  --focus: #1b4f86;
+  --focus: #b82042;
+  --accent-fill: #c52649;
+  --accent-hover: #a7213e;
 }
 
 html body .portfolio-shell[data-theme="paper"] {
-  --page-bg: #f1ede2;
-  --surface: #f7f2e5;
-  --surface-2: #ebe3d3;
-  --text: #27231c;
-  --muted: #625c51;
-  --muted-strong: #464137;
-  --border: #d5c8b3;
-  --border-soft: #e3d9c8;
-  --divider: #d7cbb8;
-  --accent: #2d78c2;
-  --hero-bg: #f1ede2;
-  --hero-panel: #f7f2e5;
+  --page-bg: #f6ece1;
+  --surface: #fff7ed;
+  --surface-2: #f4e4d9;
+  --text: #352726;
+  --muted: #6c5651;
+  --muted-strong: #59423e;
+  --border: #dec8bd;
+  --border-soft: #e9d7ce;
+  --divider: #e3d0c6;
+  --accent: #a72d45;
+  --hero-bg: #f6ece1;
+  --hero-panel: #fff7ed;
   --hero-panel-border: #d7ccb9;
   --footer-bg: transparent;
-  --focus: #1b4f86;
+  --focus: #a72d45;
+  --accent-fill: #ad3049;
+  --accent-hover: #8e2439;
 }
 
 .portfolio-shell {
@@ -105,11 +111,7 @@ html body .portfolio-shell[data-theme="paper"] {
   position: fixed;
   z-index: -1;
   inset: 0;
-  background:
-    radial-gradient(ellipse at 74% 14%, rgb(45 120 194 / 10%), transparent 34%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' fill='none'%3E%3Cpath d='M-80 670C210 670 220 310 520 310s270 390 570 390 330-290 590-290' stroke='%232d78c2' stroke-opacity='.16' stroke-width='1'/%3E%3Cpath d='M-100 720C190 720 240 360 520 360s290 390 570 390 350-290 610-290' stroke='%232d78c2' stroke-opacity='.1' stroke-width='1'/%3E%3Cpath d='M-80 620C230 620 200 260 520 260s250 390 570 390 310-290 590-290' stroke='%232d78c2' stroke-opacity='.08' stroke-width='1'/%3E%3C/svg%3E");
-  background-position: center;
-  background-size: cover;
+  background: none;
   content: "";
   opacity: 0.8;
   pointer-events: none;
@@ -392,9 +394,7 @@ html body .portfolio-shell[data-theme="paper"] {
 }
 
 .portfolio-shell .hero::before {
-  background:
-    radial-gradient(circle at 75% 35%, rgb(45 120 194 / 14%), transparent 33%),
-    radial-gradient(circle at 18% 76%, rgb(45 120 194 / 7%), transparent 30%);
+  background: none;
 }
 
 .portfolio-shell .hero-grid-bg {
@@ -774,4 +774,25 @@ html body .portfolio-shell[data-theme="paper"] {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Coral accents are shared by all three palettes; fill is darker for white labels. */
+html body .portfolio-shell .btn-coral,
+html body .portfolio-shell .project-open-btn,
+html body .portfolio-shell .form-btn-coral,
+html body .portfolio-shell .hero-question,
+html body .portfolio-shell .project-live-badge,
+html body .portfolio-shell .nav-links .nav-cta,
+html body .portfolio-shell .theme-switcher button.active,
+html body .portfolio-shell .mobile-theme-switcher button.active,
+html body .portfolio-shell .skip-link {
+  background: var(--accent-fill) !important;
+}
+
+html body .portfolio-shell .btn-coral:hover,
+html body .portfolio-shell .project-open-btn:hover,
+html body .portfolio-shell .form-btn-coral:hover,
+html body .portfolio-shell .hero-question:hover,
+html body .portfolio-shell .nav-links .nav-cta:hover {
+  background: var(--accent-hover) !important;
 }
