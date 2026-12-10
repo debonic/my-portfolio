@@ -59,6 +59,26 @@ const invoiceTool = {
    English strings remain the source keys so React state and routing stay stable. */
 const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
   es: {
+    "I started in customer service in 2015. In STR, I cover inquiries through checkout and document handoffs.": "Empecé en atención al cliente en 2015. Hoy apoyo a equipos de alquiler desde la consulta hasta la salida y documento lo que necesita saber el siguiente turno.",
+    "“Can this be simpler?”": "¿Se puede simplificar?",
+    "Contact me about STR support": "Contáctame sobre soporte operativo para alquileres",
+    "Tell me what your team needs help covering.": "Cuéntame qué necesita cubrir tu equipo.",
+    "What do you manage?": "¿Qué gestionas?",
+    "What sets you apart?": "¿Qué te distingue?",
+    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "Operaciones para huéspedes en Jersey Shore, Vermont y Nueva Orleans.",
+    "Based in the Philippines (UTC+8)": "Desde Filipinas (UTC+8)",
+    "Short-term rental operations": "Operaciones para alquileres de corta estancia",
+    "I handle guest messages, check-ins, escalations, and handoffs for STR teams.": "Soy Von. Atiendo mensajes de huéspedes, coordino llegadas y hago seguimiento de incidencias entre turnos.",
+    "Guest support across 400+ properties": "Atención a huéspedes en más de 400 propiedades",
+    "Fictional example": "Ejemplo ficticio",
+    "A same-day arrival": "Una llegada el mismo día",
+    "Open issue": "Incidencia pendiente",
+    "Readiness unconfirmed": "Habitación aún sin confirmar",
+    "Owner": "Responsable",
+    "Operations": "Operaciones",
+    "Next action": "Próximo paso",
+    "Confirm readiness before messaging the guest.": "Confirmar que la habitación esté lista antes de avisar al huésped.",
+    "At shift change, the next person can see what is still open and who is handling it.": "En el cambio de turno, la siguiente persona puede ver qué sigue pendiente y quién se encarga.",
 
     "About":"Acerca de",
     "Experience":"Experiencia",
@@ -131,6 +151,26 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "STR OpsDesk":"STR OpsDesk",
   },
   fr: {
+    "I started in customer service in 2015. In STR, I cover inquiries through checkout and document handoffs.": "J’ai commencé dans le service client en 2015. Aujourd’hui, j’accompagne les équipes de location de la demande au départ et je note ce que l’équipe suivante doit savoir.",
+    "“Can this be simpler?”": "Peut-on faire plus simple ?",
+    "Contact me about STR support": "Contactez-moi pour vos besoins en location courte durée",
+    "Tell me what your team needs help covering.": "Dites-moi ce que votre équipe a besoin de couvrir.",
+    "What do you manage?": "Que gérez-vous ?",
+    "What sets you apart?": "Qu’est-ce qui vous distingue ?",
+    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "Opérations voyageurs sur la côte du New Jersey, dans le Vermont et à La Nouvelle-Orléans.",
+    "Based in the Philippines (UTC+8)": "Basé aux Philippines (UTC+8)",
+    "Short-term rental operations": "Opérations pour locations de courte durée",
+    "I handle guest messages, check-ins, escalations, and handoffs for STR teams.": "Je suis Von. Je réponds aux voyageurs, je coordonne les arrivées et je veille au suivi des incidents entre les équipes.",
+    "Guest support across 400+ properties": "Assistance aux voyageurs dans plus de 400 logements",
+    "Fictional example": "Exemple fictif",
+    "A same-day arrival": "Une arrivée le jour même",
+    "Open issue": "Point à régler",
+    "Readiness unconfirmed": "Chambre pas encore confirmée",
+    "Owner": "Responsable",
+    "Operations": "Opérations",
+    "Next action": "Prochaine étape",
+    "Confirm readiness before messaging the guest.": "Vérifier que la chambre est prête avant de prévenir le voyageur.",
+    "At shift change, the next person can see what is still open and who is handling it.": "À la relève, la personne suivante voit ce qui reste à faire et qui s’en occupe.",
 
     "About":"À propos",
     "Experience":"Expérience",
@@ -203,6 +243,26 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "STR OpsDesk":"STR OpsDesk",
   },
   fil: {
+    "I started in customer service in 2015. In STR, I cover inquiries through checkout and document handoffs.": "Nagsimula ako sa customer service noong 2015. Ngayon, tumutulong ako sa rental teams mula inquiry hanggang checkout at sinusulat ko ang kailangang malaman ng susunod na shift.",
+    "“Can this be simpler?”": "Pwede bang mas simple?",
+    "Contact me about STR support": "Kontakin ako para sa STR support",
+    "Tell me what your team needs help covering.": "Sabihin mo kung alin ang kailangan ng tulong ng team mo.",
+    "What do you manage?": "Ano ang hawak mo?",
+    "What sets you apart?": "Ano ang kaibahan mo?",
+    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "Guest operations sa Jersey Shore, Vermont, at New Orleans.",
+    "Based in the Philippines (UTC+8)": "Nasa Pilipinas (UTC+8)",
+    "Short-term rental operations": "Operations para sa short-term rentals",
+    "I handle guest messages, check-ins, escalations, and handoffs for STR teams.": "Ako si Von. Sumasagot ako sa guest messages, nag-aasikaso ng check-in, at nagtutuloy ng mga na-escalate na issue sa susunod na shift.",
+    "Guest support across 400+ properties": "Guest support sa mahigit 400 property",
+    "Fictional example": "Halimbawang kathang-isip",
+    "A same-day arrival": "May darating ngayong araw",
+    "Open issue": "Bukas na issue",
+    "Readiness unconfirmed": "Hindi pa kumpirmadong handa ang kuwarto",
+    "Owner": "Responsable",
+    "Operations": "Operations",
+    "Next action": "Susunod na gagawin",
+    "Confirm readiness before messaging the guest.": "Kumpirmahin kung handa na ang kuwarto bago mag-update sa guest.",
+    "At shift change, the next person can see what is still open and who is handling it.": "Sa handoff, makikita ng susunod na shift kung ano pa ang bukas at sino ang may hawak.",
 
     "About":"Tungkol sa akin",
     "Experience":"Karanasan",
@@ -275,6 +335,26 @@ const LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     "STR OpsDesk":"STR OpsDesk",
   },
   zh: {
+    "I started in customer service in 2015. In STR, I cover inquiries through checkout and document handoffs.": "我在 2015 年开始从事客服工作。现在我为短租团队提供从咨询到退房的支持，并记录下一班需要了解的事项。",
+    "“Can this be simpler?”": "能不能更简单？",
+    "Contact me about STR support": "联系我，了解短租支持",
+    "Tell me what your team needs help covering.": "告诉我你的团队需要哪些支持。",
+    "What do you manage?": "你负责管理什么？",
+    "What sets you apart?": "你有什么不同？",
+    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "为新泽西海岸、佛蒙特州和新奥尔良的住客提供运营支持。",
+    "Based in the Philippines (UTC+8)": "位于菲律宾（UTC+8）",
+    "Short-term rental operations": "短租运营支持",
+    "I handle guest messages, check-ins, escalations, and handoffs for STR teams.": "我是 Von。我负责回复住客消息、协调入住，并跟进交班时尚未解决的问题。",
+    "Guest support across 400+ properties": "为 400 多处房源提供住客支持",
+    "Fictional example": "虚构示例",
+    "A same-day arrival": "当天入住",
+    "Open issue": "待处理问题",
+    "Readiness unconfirmed": "尚未确认房间是否准备就绪",
+    "Owner": "负责人",
+    "Operations": "运营团队",
+    "Next action": "下一步",
+    "Confirm readiness before messaging the guest.": "先确认房间已准备就绪，再通知住客。",
+    "At shift change, the next person can see what is still open and who is handling it.": "交班时，下一班同事可以看到哪些事项尚未解决，以及由谁负责。",
 
     "About":"关于我",
     "Experience":"经历",
@@ -359,7 +439,7 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
     ", with a technical edge in automation, AI, and practical web projects. I don’t just operate software. I look for ways to make the operation work better.": ", con un enfoque técnico en automatización, IA y proyectos web prácticos. No solo manejo software. Busco formas de hacer que la operación funcione mejor.",
     "STR OPERATIONS · PHILIPPINES · REMOTE": "OPERACIONES STR · FILIPINAS · REMOTO",
     "Guest services across 400+ properties.": "Atención a huéspedes en más de 400 propiedades.",
-    "U.S.-based STR operations across multiple markets — NJ Shore, Vermont, New Orleans. Handling guest-facing work and the processes behind it.": "Operaciones STR basadas en EE. UU. en varios mercados: NJ Shore, Vermont y Nueva Orleans. Gestiono el trabajo de cara al huésped y los procesos que hay detrás.",
+    "Guest operations across the Jersey Shore, Vermont, and New Orleans.": "Operaciones STR basadas en EE. UU. en varios mercados: NJ Shore, Vermont y Nueva Orleans. Gestiono el trabajo de cara al huésped y los procesos que hay detrás.",
     "Inquiry handling, reservation support, check-in coordination, issue resolution, and escalation management.": "Gestión de consultas, apoyo a reservas, coordinación del check-in, resolución de problemas y gestión de escalaciones.",
     "Pre-arrival workflows, guest verification, preparation, and coordination before check-in day.": "Flujos previos a la llegada, verificación de huéspedes, preparación y coordinación antes del día del check-in.",
     "Maintenance coordination, cleaning follow-up, troubleshooting, and operational tracking across turnovers.": "Coordinación de mantenimiento, seguimiento de limpieza, solución de problemas y control operativo durante los cambios de huéspedes.",
@@ -741,34 +821,13 @@ const EXTRA_LANGUAGE_DICTIONARIES: Record<string, Record<string, string>> = {
   }
 };
 
-/* ── REVEAL COMPONENT ── */
-function Reveal({ children, delay = 0, from = "bottom" }: {
+/* Keep content readable before client hydration. */
+function Reveal({ children }: {
   children: React.ReactNode;
   delay?: number;
   from?: "bottom" | "left" | "right";
 }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const obs = new IntersectionObserver(
-      ([e]) => { if (e.isIntersecting) { setVisible(true); obs.disconnect(); } },
-      { threshold: 0.1 }
-    );
-    obs.observe(el);
-    return () => obs.disconnect();
-  }, []);
-  const transforms = { bottom: "translateY(32px)", left: "translateX(-24px)", right: "translateX(24px)" };
-  return (
-    <div ref={ref} style={{
-      opacity: visible ? 1 : 0,
-      transform: visible ? "none" : transforms[from],
-      transition: `opacity 0.7s ease ${delay}ms, transform 0.7s ease ${delay}ms`,
-    }}>
-      {children}
-    </div>
-  );
+  return <div>{children}</div>;
 }
 
 /* ── LISTING CARD (reusable Airbnb-style card) ── */
@@ -782,7 +841,7 @@ function ListingCard({ eyebrow, title, body, footer, accent = false }: {
   return (
     <div style={{
       background: "var(--surface)",
-      border: `1px solid ${accent ? "#FF5A5F55" : "var(--border)"}`,
+      border: `1px solid ${accent ? "var(--coral-tint)" : "var(--border)"}`,
       borderRadius: 16,
       padding: "1.6rem",
       boxShadow: accent
@@ -805,18 +864,18 @@ function ListingCard({ eyebrow, title, body, footer, accent = false }: {
 const AirbnbChip = () => (
   <div className="platform-chip platform-chip--airbnb">
     <span className="platform-icon">
-    <svg viewBox="0 0 24 24" width="18" height="18" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" xmlns="http://www.w3.org/2000/svg">
       <path fill="#FF5A5F" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm3.94 16.667c-.093.318-.27.6-.516.818-.246.218-.549.363-.875.418-.328.055-.663.018-.972-.107-.31-.125-.579-.332-.776-.597-.62-.834-.93-1.847-1.128-2.875-.07-.362-.126-.728-.168-1.095a20.122 20.122 0 0 1-.168 1.095c-.198 1.028-.508 2.04-1.128 2.875-.197.265-.466.472-.776.597-.31.125-.644.162-.972.107a1.907 1.907 0 0 1-.875-.418 1.903 1.903 0 0 1-.516-.818c-.356-1.173-.094-2.439.496-3.5.444-.797 1.066-1.468 1.734-2.082a21.92 21.92 0 0 1 1.374-1.114 20.735 20.735 0 0 1-.86-1.576C9.915 7.4 9.6 6.248 9.904 5.13c.092-.338.266-.649.507-.903.24-.254.54-.444.872-.554a2.21 2.21 0 0 1 1.434 0c.332.11.632.3.872.554.241.254.415.565.507.903.304 1.118-.01 2.27-.486 3.265a20.732 20.732 0 0 1-.86 1.576c.48.356.936.73 1.374 1.114.668.614 1.29 1.285 1.734 2.082.59 1.061.852 2.327.496 3.5zm-3.94-9.292a4.56 4.56 0 0 0 .46-1.04c.142-.522.124-1.036-.097-1.423a.677.677 0 0 0-.363-.3.677.677 0 0 0-.363.3c-.22.387-.239.9-.097 1.423.11.403.268.735.46 1.04zm0 2.5c-.327.265-.64.543-.935.835-.63.621-1.167 1.3-1.494 2.03-.354.8-.44 1.651-.166 2.37.068.18.174.342.31.474.137.133.3.234.48.295a.978.978 0 0 0 .56.028c.184-.051.352-.152.49-.29.527-.527.78-1.313.943-2.116.118-.576.19-1.162.234-1.75a15.59 15.59 0 0 0-.422-1.876zm1.87 3.044c.163.803.416 1.589.943 2.116.138.138.306.239.49.29a.978.978 0 0 0 .56-.028c.18-.061.343-.162.48-.295.136-.132.242-.295.31-.474.274-.719.188-1.57-.166-2.37-.327-.73-.864-1.409-1.494-2.03a15.47 15.47 0 0 0-.935-.835 15.589 15.589 0 0 0-.422 1.876c.044.588.116 1.174.234 1.75z"/>
     </svg>
     </span>
-    <span style={{ fontWeight: 700, fontSize: "0.78rem", color: "#FF5A5F" }}>Airbnb</span>
+    <span style={{ fontWeight: 700, fontSize: "0.78rem", color: "var(--accent)" }}>Airbnb</span>
   </div>
 );
 
 const VrboChip = () => (
   <div className="platform-chip platform-chip--vrbo">
     <span className="platform-icon">
-    <svg viewBox="0 0 48 16" width="40" height="13" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 48 16" width="40" height="13" xmlns="http://www.w3.org/2000/svg">
       <text x="0" y="13" fontSize="14" fontWeight="900" fill="#1B5E9B" fontFamily="Arial Black, sans-serif" letterSpacing="-0.5">vrbo</text>
     </svg>
     </span>
@@ -826,11 +885,11 @@ const VrboChip = () => (
 const BookingChip = () => (
   <div className="platform-chip platform-chip--booking">
     <span className="platform-icon">
-    <svg viewBox="0 0 24 24" width="18" height="18" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" xmlns="http://www.w3.org/2000/svg">
       <path fill="#003580" d="M21.6 0H2.4A2.4 2.4 0 0 0 0 2.4v19.2A2.4 2.4 0 0 0 2.4 24h19.2a2.4 2.4 0 0 0 2.4-2.4V2.4A2.4 2.4 0 0 0 21.6 0zM9 17H6V7h3v10zm5 0h-3V7h3v10zm5 0h-3V7h3v10z"/>
     </svg>
     </span>
-    <span style={{ fontWeight: 700, fontSize: "0.78rem", color: "#003580" }}>Booking.com</span>
+    <span style={{ fontWeight: 700, fontSize: "0.78rem", color: "var(--booking-label)" }}>Booking.com</span>
   </div>
 );
 
@@ -850,25 +909,18 @@ const PlatformBadge = ({ label, color, bg, border }: { label: string; color: str
 };
 
 const ToolBadge = ({ label }: { label: string }) => (
-  <span style={{ display: "inline-block", background: "#f7f4f0", border: "1px solid #e8e3dc", borderRadius: 8, padding: "0.35rem 0.7rem", fontSize: "0.72rem", fontWeight: 500, color: "#484848" }}>{label}</span>
+  <span style={{ display: "inline-block", background: "var(--surface-2)", border: "1px solid var(--border)", borderRadius: 8, padding: "0.35rem 0.7rem", fontSize: "0.72rem", fontWeight: 500, color: "var(--text)" }}>{label}</span>
 );
 
 /* ── INSTAGRAM ICON ── */
 const IgIcon = () => (
-  <svg viewBox="0 0 24 24" width="15" height="15" xmlns="http://www.w3.org/2000/svg">
+  <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="15" height="15" xmlns="http://www.w3.org/2000/svg">
     <defs><linearGradient id="ig" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stopColor="#f09433"/><stop offset="50%" stopColor="#dc2743"/><stop offset="100%" stopColor="#bc1888"/></linearGradient></defs>
     <path fill="url(#ig)" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
   </svg>
 );
 
 /* ── ARROW ICONS ── */
-/* ── STAR RATING ── */
-const Stars = ({ n = 5 }: { n?: number }) => (
-  <span aria-label={`${n} out of 5 stars`} style={{ color: "#FF5A5F", fontSize: "0.75rem", letterSpacing: 1 }}>
-    {"★".repeat(n)}{"☆".repeat(5 - n)}
-  </span>
-);
-
 /* Shared theme styles. */
 function PortfolioThemeStyles() {
   return <style>{`
@@ -1226,7 +1278,7 @@ export default function HomePage() {
   const [scrolled, setScrolled] = useState(false);
   const [formStatus, setFormStatus] = useState<"idle" | "loading" | "success" | "saved" | "error">("idle");
   const [formFeedback, setFormFeedback] = useState("");
-  const [heroQuestion, setHeroQuestion] = useState("What do you actually do?");
+  const [heroQuestion, setHeroQuestion] = useState("");
   const [theme, setTheme] = useState<"dark" | "light" | "paper">("dark");
   const [language, setLanguage] = useState<"en" | "es" | "fr" | "fil" | "zh">("en");
   const [activeSection, setActiveSection] = useState("home");
@@ -2064,17 +2116,7 @@ export default function HomePage() {
           <span>Von Untalan</span>
         </a>
         <div className="nav-profile">
-          <Image
-            className="nav-avatar"
-            src="/profile-picture.jpg"
-            alt=""
-            width={46}
-            height={46}
-          />
-          <div>
-            <p className="nav-profile-name">Von Untalan</p>
-            <p className="nav-profile-role">STR Operations + Guest Services</p>
-          </div>
+          <p className="nav-profile-role">STR Operations + Guest Services</p>
         </div>
         <nav className="nav-links" aria-label="Main navigation">
           {[
@@ -2092,7 +2134,7 @@ export default function HomePage() {
               title={sidebarCollapsed ? label : undefined}
               aria-current={activeSection === id ? "page" : undefined}
             >
-              <svg className="nav-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+              <svg className="nav-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round">
                 <path d={icon} />
               </svg>
               <span className="nav-item-label">{label}</span>
@@ -2106,7 +2148,7 @@ export default function HomePage() {
           aria-expanded={!sidebarCollapsed}
           onClick={() => setSidebarCollapsed((collapsed) => !collapsed)}
         >
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <path d={sidebarCollapsed ? "m9 6 6 6-6 6" : "m15 6-6 6 6 6"} />
           </svg>
         </button>
@@ -2139,7 +2181,9 @@ export default function HomePage() {
                 aria-pressed={theme === value}
                 onClick={() => setPortfolioTheme(value as "dark" | "light" | "paper")}
               >
-                {value === "dark" ? "☾" : value === "light" ? "☀" : "◉"}
+                <svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round">
+                  {value === "dark" ? <path d="M20 15a8 8 0 0 1-11-11 8.1 8.1 0 1 0 11 11Z" /> : value === "light" ? <><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19" /></> : <><rect x="5" y="4" width="14" height="16" rx="2" /><path d="M9 9h6m-6 4h6" /></>}
+                </svg>
                 <span>{label}</span>
               </button>
             ))}
@@ -2198,112 +2242,44 @@ export default function HomePage() {
 
       {/* ── HERO ── */}
       <section id="home" className="hero" aria-labelledby="hero-title">
-        <div className="hero-grid-bg" />
-
         <div className="hero-body">
           <div className="hero-layout">
-            <div>
-              <p className="hero-kicker">SHORT-TERM RENTAL OPERATIONS</p>
-
-              <h1 id="hero-title" className="hero-h1">
-                Hi, I&apos;m <em>Von.</em>
-              </h1>
-
+            <div className="hallmark-intro">
+              <h1 id="hero-title" className="hero-h1">Short-term rental operations</h1>
               <p className="hero-p">
-                I help short-term rental teams <strong>handle guest messages, check-ins, and escalations</strong>. I stay on open issues and document the next step so the next shift knows where to pick up.
+                I handle guest messages, check-ins, escalations, and handoffs for STR teams.
               </p>
-
               <div className="hero-actions">
-                <button className="btn-coral" onClick={() => scrollTo("str-operations")}>See my work</button>
-                <button className="btn-ghost-white" onClick={() => scrollTo("contact")}>Get in touch</button>
+                <a className="btn-coral" href="#portfolio">See my work</a>
+                <a className="btn-ghost-white" href="#contact">Get in touch</a>
               </div>
-
-              <div className="hero-meta">
-                <span>400+ STR Properties</span>
-                <span>Remote · UTC+8</span>
-                <span>Guest Services &amp; Shift Handoffs</span>
-              </div>
-
-              <div className="hero-system">
-                <span className="hero-system-dot" />
-                <span>AVAILABLE FOR REMOTE PROJECTS · PHILIPPINES</span>
-              </div>
+              <p className="hallmark-proof">Guest support across 400+ properties</p>
             </div>
 
-            <div className="hero-ask">
-              <h2 className="hero-ask-title">Want to know how I work?</h2>
-
-              <div className="hero-question-list">
-                {[
-                  "What do you actually do?",
-                  "How do you handle guest communications?",
-                  "What does property management mean in your role?",
-                  "What makes you different from a typical VA?",
-                ].map((question) => (
-                  <button
-                    key={question}
-                    className={`hero-question ${heroQuestion === question ? "active" : ""}`}
-                    onClick={() => setHeroQuestion(question)}
-                  >
-                    {question}
-                  </button>
-                ))}
-              </div>
-
-              <div className="hero-answer">
-                {heroQuestion === "What do you actually do?" &&
-                  "I work in short-term rental operations, with a strong focus on guest communications and the day-to-day work that keeps properties running smoothly. My experience includes guest inquiries, reservation support, pre-arrival communication, check-in support, troubleshooting, issue and escalation management, maintenance and cleaning coordination, follow-ups, reporting, documentation, and internal handovers. I work across the systems behind the operation too, making sure information is organized and the right people know what needs to happen next."}
-                {heroQuestion === "How do you handle guest communications?" &&
-                  "I treat guest communication as part of the operation, not just customer service. I handle questions, requests, complaints, check-in concerns, troubleshooting, reservation-related issues, and situations that need escalation. I focus on being responsive, accurate, calm, and clear about the next step while keeping the relevant operational context in mind."}
-                {heroQuestion === "What does property management mean in your role?" &&
-                  "For me, property management is about keeping the moving parts of a short-term rental operation organized. That includes reservations, pre-arrival requirements, guest concerns, cleaning and maintenance coordination, open issues, follow-ups, documentation, and handovers. In a multi-property environment, consistency and good information flow matter because small details can quickly become bigger operational problems."}
-                {heroQuestion === "How do you use automation and AI?" &&
-                  "Automation and AI are interests and practical tools I’m learning to use alongside my STR operations experience. I experiment with n8n, APIs, webhooks, AI-assisted workflows, and custom tools when they can reduce repetitive work or improve a process. I’m self-taught and still learning, so I don’t present myself as an automation or AI expert. I’m interested in understanding what technology can realistically improve and building things to learn by doing."}
-                {heroQuestion === "What makes you different from a typical VA?" &&
-                  "My foundation is STR operations. I understand guest communications, property management workflows, follow-ups, escalations, coordination, SOPs, and the realities of keeping day-to-day operations moving. My technical interest gives me another way to look at problems. If something is unnecessarily manual, scattered, or repetitive, I naturally start thinking about whether the process, documentation, or technology could be improved."}
-                {heroQuestion === "What technical stuff are you learning?" &&
-                  "Outside of my STR work, I’m teaching myself practical technology through personal projects. I’ve been exploring web development, n8n automation, AI-assisted development, Linux, Docker, self-hosting, networking, Raspberry Pi, ESP32, Arduino, and cybersecurity-related projects. I’m not claiming to be an expert in these areas yet. I’m building, experimenting, troubleshooting, and learning because I genuinely enjoy figuring out how things work."}
-              </div>
-            </div>
+            <aside className="hallmark-handoff" aria-labelledby="hero-handoff-title">
+              <p className="hallmark-note">Fictional example</p>
+              <h2 id="hero-handoff-title">A same-day arrival</h2>
+              <dl>
+                <div><dt>Open issue</dt><dd>Readiness unconfirmed</dd></div>
+                <div><dt>Owner</dt><dd>Operations</dd></div>
+                <div><dt>Next action</dt><dd>Confirm readiness before messaging the guest.</dd></div>
+              </dl>
+            </aside>
           </div>
         </div>
-
-        <div className="hero-corner">Von Untalan · Philippines · UTC+8</div>
       </section>
 
       {/* ── ABOUT ── */}
       <section id="about" className="sec sec-bg-white" aria-labelledby="about-title">
         <div className="sec-inner">
           <Reveal>
-            <p className="sec-eyebrow">About</p>
             <h2 id="about-title" className="sec-h2">What I handle on shift.</h2>
 
-            <div className="about-grid">
-              <div>
-                <p className="about-p">I&apos;m Von Untalan, a Filipino remote STR operations specialist. I bring a customer-service background to guest communication and day-to-day property operations.</p>
-                <p className="about-p">I started in BPO in 2015 and moved into remote STR work. I support teams from the first inquiry through checkout, then document what still needs attention.</p>
-                <p className="about-p">When notes or follow-ups are scattered, I build a checklist or a small tool around the shift. The next person can see what happened and what to do next.</p>
-              </div>
-
-              <div>
-                {/* airbnb-style "review" card as a quote */}
-                <div className="review-card">
-                  <Stars />
-                  <p className="review-text" style={{ marginTop: "0.6rem" }}>"Can this be automated? Can this be simpler? How does the system behind this actually work?"</p>
-                  <p className="review-author">Von Untalan</p>
-                  <p className="review-meta">STR Operations · Philippines · Remote</p>
-                </div>
-
-                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.65rem" }}>
-                  {[["Operate", "Keep the workflow moving"], ["Analyze", "Find friction and gaps"], ["Build", "Create tools and systems"], ["Improve", "Test and make it better"]].map(([t, d]) => (
-                    <ListingCard key={t} title={t} body={d} />
-                  ))}
-                </div>
-              </div>
+            <div className="hallmark-about-copy">
+              <p className="about-p">I started in customer service in 2015. In STR, I cover inquiries through checkout and document handoffs.</p>
             </div>
 
             <div className="stats-row">
-              <div className="stat-cell"><div className="stat-num">400+</div><div className="stat-lbl">STR Properties</div></div>
               <div className="stat-cell"><div className="stat-num">10+</div><div className="stat-lbl">Systems & Platforms</div></div>
               <div className="stat-cell"><div className="stat-num">11+</div><div className="stat-lbl">Years Work Experience</div></div>
             </div>
@@ -2317,19 +2293,17 @@ export default function HomePage() {
       <section id="str-operations" className="sec sec-bg-warm" aria-labelledby="operations-title">
         <div className="sec-inner">
           <Reveal>
-            <p className="sec-eyebrow">STR Operations</p>
             <h2 id="operations-title" className="sec-h2">Guest services across 400+ properties.</h2>
-            <p className="sec-sub">U.S.-based STR operations across multiple markets — NJ Shore, Vermont, New Orleans. Handling guest-facing work and the processes behind it.</p>
+            <p className="sec-sub">Guest operations across the Jersey Shore, Vermont, and New Orleans.</p>
 
             <div className="ops-grid">
               {[
-                ["🏠", "Guest Services",        "Inquiry handling, reservation support, check-in coordination, issue resolution, and escalation management."],
-                ["📋", "Pre-Arrival",            "Pre-arrival workflows, guest verification, preparation, and coordination before check-in day."],
-                ["🔧", "Maintenance & Cleaning", "Maintenance coordination, cleaning follow-up, troubleshooting, and operational tracking across turnovers."],
-                ["📁", "Systems & SOPs",         "Documentation, reporting, SOPs, process organization, and operational workflow design."],
-              ].map(([icon, h, p]) => (
-                <article className="ops-card" key={h as string}>
-                  <div className="ops-icon">{icon}</div>
+                ["Guest Services",        "Guest questions, reservation support, and escalations."],
+                ["Pre-Arrival",            "Arrival instructions, guest verification, and check-in coordination."],
+                ["Maintenance & Cleaning", "Maintenance follow-ups and open turnover issues."],
+                ["Systems & SOPs",         "Documentation, reporting, SOPs, process organization, and operational workflow design."],
+              ].map(([h, p]) => (
+                <article className="ops-card" key={h}>
                   <h3 className="ops-h3">{h}</h3>
                   <p className="ops-p">{p}</p>
                 </article>
@@ -2337,15 +2311,15 @@ export default function HomePage() {
             </div>
 
             {/* platform logos in context */}
-            <div style={{ marginTop: "2.5rem", paddingTop: "2rem", borderTop: "1px solid #ede8e0" }}>
-              <p style={{ fontSize: "0.65rem", fontWeight: 700, letterSpacing: "0.1em", color: "#b0a898", textTransform: "uppercase", marginBottom: "1rem" }}>Platforms I work in</p>
+            <div style={{ marginTop: "2.5rem", paddingTop: "2rem", borderTop: "1px solid var(--border)" }}>
+              <p style={{ fontSize: "0.65rem", fontWeight: 700, color: "var(--muted)", marginBottom: "1rem" }}>Platforms I work in</p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem", alignItems: "center" }}>
                 <AirbnbChip />
                 <VrboChip />
                 <BookingChip />
                 <PlatformBadge label="Guesty" color="#0A2540" bg="#f0f4fa" border="#c9d5e8" />
                 <PlatformBadge label="Hostaway" color="#1B3A6B" bg="#f0f4fa" border="#c9d5e8" />
-                <PlatformBadge label="Breezeway" color="#00827a" bg="#f0faf9" border="#b5e0de" />
+                <PlatformBadge label="Breezeway" color="var(--breezeway-label)" bg="#f0faf9" border="#b5e0de" />
                 <PlatformBadge label="Enso Connect" color="#5e35b1" bg="#f5f0ff" border="#d4c4f5" />
               </div>
             </div>
@@ -2359,15 +2333,13 @@ export default function HomePage() {
       <section id="experience" className="sec sec-bg-white" aria-labelledby="experience-title">
         <div className="sec-inner">
           <Reveal>
-            <p className="sec-eyebrow">Experience</p>
             <h2 id="experience-title" className="sec-h2">Operations came first.</h2>
-            <p className="sec-sub">I didn't leave operations to become technical. I kept working in operations while learning how to build better systems around the work.</p>
 
             <div className="timeline">
               {[
-                { year: "2015 — 2024", title: "BPO / Customer Service / Sales", role: "Foundation", copy: "Built a strong foundation in customer communication, sales, problem-solving, handling difficult conversations, and working inside structured operational environments." },
-                { year: "2024 — Present", title: "Remote Work & STR Operations", role: "Operations", copy: "Supporting U.S.-based short-term rental operations across multiple markets. Guest services, reservations, pre-arrival workflows, escalations, maintenance coordination, cleaning coordination, reporting, SOPs, and internal operations." },
-                { year: "2024 — Present", title: "Automation · AI · Technical Projects", role: "Building", copy: "Building practical automations, web applications, Chrome extensions, self-hosted systems, and AI-assisted projects alongside operations work. Start with the problem, build the simplest useful solution." },
+                { year: "2015 — 2024", title: "BPO / Customer Service / Sales", role: "Foundation", copy: "Customer communication, sales, and handling difficult conversations." },
+                { year: "2024 — Present", title: "Remote Work & STR Operations", role: "Operations", copy: "Guest messages, reservations, and escalations for U.S. rentals." },
+                { year: "2024 — Present", title: "Automation · AI · Technical Projects", role: "Building", copy: "Built automations, browser tools, and self-hosted projects alongside operations." },
               ].map((item, i) => (
                 <Reveal key={item.title} delay={i * 80}>
                   <article className="tl-item">
@@ -2392,42 +2364,78 @@ export default function HomePage() {
           <Reveal>
             <div className="portfolio-head">
               <div>
-                <p className="sec-eyebrow">Projects</p>
                 <h2 id="portfolio-title" className="sec-h2">Tools I built for STR shifts.</h2>
               </div>
-              <p style={{ fontSize: "0.82rem", color: "#717171", maxWidth: 320, marginBottom: "0.15rem", fontWeight: 300 }}>
+              <p className="hallmark-project-note">
                 Illustrated snapshots use fictional sample data. Internal tools aren’t linked.
               </p>
             </div>
           </Reveal>
 
-          <div className="featured-project-grid">
-            {featuredProjects.map((p, i) => (
-              <Reveal key={p.title} delay={i * 80}>
-                <article className="project-card">
-                  <div className="project-img-wrap">
-                    <img className="project-img" src={p.image} alt={p.imageAlt} loading="lazy" />
-                    <div className="project-live-badge">SAMPLE SNAPSHOT</div>
-                  </div>
-                  <div className="project-body">
-                    <div>
-                      <p className="project-num">FEATURED / {String(i + 1).padStart(2, "0")}</p>
-                      <h3 className="project-title">{p.title}</h3>
-                      <p className="project-cat">{p.category}</p>
-                    </div>
-                    <div>
-                      <p className="project-desc">{p.description}</p>
-                      <div className="project-tag-list">{p.tags.map(t => <span className="project-tag" key={t}>{t}</span>)}</div>
-                    </div>
-                  </div>
-                </article>
-              </Reveal>
+          <article className="hallmark-case" aria-labelledby="handoff-case-title">
+            <div className="hallmark-case-copy">
+              <p className="hallmark-note">Fictional example</p>
+              <h3 id="handoff-case-title">Turnover &amp; Handoff</h3>
+              <p>{featuredProjects[1].description}</p>
+              <p>At shift change, the next person can see what is still open and who is handling it.</p>
+            </div>
+            <img className="hallmark-case-image" src={featuredProjects[1].image} alt={featuredProjects[1].imageAlt} width={960} height={540} loading="lazy" />
+          </article>
+
+          <div className="featured-project-grid hallmark-secondary-projects">
+            {featuredProjects.filter((_, i) => i !== 1).map((p) => (
+              <article className="project-card" key={p.title}>
+                <div className="project-img-wrap">
+                  <img className="project-img" src={p.image} alt={p.imageAlt} width={960} height={540} loading="lazy" />
+                </div>
+                <div className="project-body">
+                  <p className="project-cat">{p.category}</p>
+                  <h3 className="project-title">{p.title}</h3>
+                  <p className="project-desc">{p.description}</p>
+                </div>
+              </article>
             ))}
           </div>
 
+          <div className="hero-ask work-faq">
+              <h2 className="hero-ask-title">Want to know how I work?</h2>
+
+              <div className="hero-question-list">
+                {[
+                  "What do you actually do?",
+                  "How do you handle guest communications?",
+                  "What does property management mean in your role?",
+                  "What makes you different from a typical VA?",
+                ].map((question) => (
+                  <button
+                    key={question}
+                    className={`hero-question ${heroQuestion === question ? "active" : ""}`}
+                    aria-pressed={heroQuestion === question}
+                    onClick={() => setHeroQuestion(question)}
+                  >
+                    {question === "What does property management mean in your role?" ? "What do you manage?" : question === "What makes you different from a typical VA?" ? "What sets you apart?" : question}
+                  </button>
+                ))}
+              </div>
+
+              <div className="hero-answer" hidden={!heroQuestion} aria-live="polite">
+                {heroQuestion === "What do you actually do?" &&
+                  "I work in short-term rental operations, with a strong focus on guest communications and the day-to-day work that keeps properties running smoothly. My experience includes guest inquiries, reservation support, pre-arrival communication, check-in support, troubleshooting, issue and escalation management, maintenance and cleaning coordination, follow-ups, reporting, documentation, and internal handovers. I work across the systems behind the operation too, making sure information is organized and the right people know what needs to happen next."}
+                {heroQuestion === "How do you handle guest communications?" &&
+                  "I treat guest communication as part of the operation, not just customer service. I handle questions, requests, complaints, check-in concerns, troubleshooting, reservation-related issues, and situations that need escalation. I focus on being responsive, accurate, calm, and clear about the next step while keeping the relevant operational context in mind."}
+                {heroQuestion === "What does property management mean in your role?" &&
+                  "For me, property management is about keeping the moving parts of a short-term rental operation organized. That includes reservations, pre-arrival requirements, guest concerns, cleaning and maintenance coordination, open issues, follow-ups, documentation, and handovers. In a multi-property environment, consistency and good information flow matter because small details can quickly become bigger operational problems."}
+                {heroQuestion === "How do you use automation and AI?" &&
+                  "Automation and AI are interests and practical tools I’m learning to use alongside my STR operations experience. I experiment with n8n, APIs, webhooks, AI-assisted workflows, and custom tools when they can reduce repetitive work or improve a process. I’m self-taught and still learning, so I don’t present myself as an automation or AI expert. I’m interested in understanding what technology can realistically improve and building things to learn by doing."}
+                {heroQuestion === "What makes you different from a typical VA?" &&
+                  "My foundation is STR operations. I understand guest communications, property management workflows, follow-ups, escalations, coordination, SOPs, and the realities of keeping day-to-day operations moving. My technical interest gives me another way to look at problems. If something is unnecessarily manual, scattered, or repetitive, I naturally start thinking about whether the process, documentation, or technology could be improved."}
+                {heroQuestion === "What technical stuff are you learning?" &&
+                  "Outside of my STR work, I’m teaching myself practical technology through personal projects. I’ve been exploring web development, n8n automation, AI-assisted development, Linux, Docker, self-hosting, networking, Raspberry Pi, ESP32, Arduino, and cybersecurity-related projects. I’m not claiming to be an expert in these areas yet. I’m building, experimenting, troubleshooting, and learning because I genuinely enjoy figuring out how things work."}
+              </div>
+            </div>
+
           <div className="technical-projects">
             <div className="technical-head">
-              <p className="sec-eyebrow">More from me</p>
               <h3 className="sec-h2" style={{ fontSize: "clamp(1.5rem, 3vw, 2rem)" }}>A free freelancer tool.</h3>
             </div>
             <article className="project-card str-side-tool">
@@ -2447,7 +2455,6 @@ export default function HomePage() {
       <section id="skills" className="sec sec-bg-dark" aria-labelledby="skills-title">
         <div className="sec-inner">
           <Reveal>
-            <p className="sec-eyebrow" style={{ color: "#FF5A5F" }}>Skills & Tools</p>
             <h2 id="skills-title" className="sec-h2 sec-h2-light">The platforms I work in.</h2>
             <p className="sec-sub sec-sub-light" style={{ marginBottom: "3rem" }}>I use property management tools for reservations and guest messages, and team chat, docs, and spreadsheets for follow-ups and handoffs.</p>
 
@@ -2481,9 +2488,8 @@ export default function HomePage() {
       <section id="contact" className="sec sec-bg-dark" aria-labelledby="contact-title">
         <div className="sec-inner">
           <Reveal>
-            <p className="sec-eyebrow" style={{ color: "#FF5A5F", marginBottom: "0.5rem" }}>Contact</p>
-            <h2 id="contact-title" className="sec-h2 sec-h2-light" style={{ marginBottom: "0.5rem" }}>Need someone who can operate and build?</h2>
-            <p className="sec-sub sec-sub-light" style={{ marginBottom: "2.5rem" }}>Best suited for STR property managers, growing operations teams, and small businesses that need someone who understands both operations and technology.</p>
+            <h2 id="contact-title" className="sec-h2 sec-h2-light" style={{ marginBottom: "0.5rem" }}>Contact me about STR support</h2>
+            <p className="sec-sub sec-sub-light" style={{ marginBottom: "2.5rem" }}>Tell me what your team needs help covering.</p>
 
             {/* 3-col: info | character | form */}
             <PortfolioThemeStyles />
@@ -2497,9 +2503,7 @@ export default function HomePage() {
                 </div>
                 <div className="contact-info-card">
                   <h3 className="contact-h3">STR Operations + Guest Services</h3>
-                  <p className="contact-p">My core work is guest communication, property management support, coordination, follow-ups, and the day-to-day workflows that keep short-term rental operations moving.</p>
-                  <p className="contact-p">The technical side is the extra: I’m self-taught, curious, and always interested in finding a practical way to improve a process.</p>
-                  <div className="avail-row"><span className="avail-dot" />Philippines · UTC+8 · Remote-Ready</div>
+                  <div className="avail-row">Based in the Philippines (UTC+8)</div>
                 </div>
 
               </div>
@@ -2526,9 +2530,9 @@ export default function HomePage() {
                   {formStatus === "loading" ? "Sending…" : "Send Message"}
                 </button>
                 <div role="status" aria-live="polite">
-                  {formStatus === "success" && <p className="form-msg" style={{ color: "#4ade80" }}>Sent. I&apos;ll be in touch soon.</p>}
+                  {formStatus === "success" && <p className="form-msg" style={{ color: "var(--contact-ok)" }}>Sent. I&apos;ll be in touch soon.</p>}
                   {formStatus === "saved" && <p className="form-msg">Your message was saved, but the email notification failed. You can also <a href="mailto:vonwrkspace@gmail.com">email me directly</a>.</p>}
-                  {formStatus === "error" && <p className="form-msg" style={{ color: "#ef8d82" }}>{formFeedback.endsWith(" or") ? <>{formFeedback} <a href="mailto:vonwrkspace@gmail.com">email me directly</a>.</> : formFeedback}</p>}
+                  {formStatus === "error" && <p className="form-msg" style={{ color: "var(--contact-error)" }}>{formFeedback.endsWith(" or") ? <>{formFeedback} <a href="mailto:vonwrkspace@gmail.com">email me directly</a>.</> : formFeedback}</p>}
                 </div>
               </form>
 
